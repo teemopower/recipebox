@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 6,
-  "updated": "Nov 27, 2026",
+  "version": 7,
+  "updated": "Nov 28, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added the Kakariko Cuccos, the Forest Stage masks and the first capacity upgrades.",
+  "news": "Added the first quiver upgrade, an all-12 capacity goal and how to earn each top tier.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -151,15 +151,17 @@
       {"id": "oot.u.bottle-3", "name": "Bottle 3", "detail": "", "group": "Bottles"},
       {"id": "oot.u.bottle-4", "name": "Bottle 4", "detail": "The Big Poe bottle now takes 5 Big Poes.", "group": "Bottles"},
       {"id": "oot.u.bottle-5", "name": "Bottle 5", "detail": "New in the remake: from the Castle Town Potion Shop.", "group": "Bottles"},
-      {"id": "oot.u.quiver-50", "name": "Biggest Quiver (50 arrows)", "group": "Capacity"},
-      {"id": "oot.u.bomb-bag-40", "name": "Biggest Bomb Bag (40 bombs)", "group": "Capacity"},
+      {"id": "oot.u.quiver-40", "name": "Bigger Quiver (40 arrows)", "detail": "First upgrade, from 30. Adult shooting gallery in Kakariko: hit all 10 targets.", "group": "Capacity"},
+      {"id": "oot.u.quiver-50", "name": "Biggest Quiver (50 arrows)", "group": "Capacity", "detail": "Score 1,400+ at horseback archery at the Gerudo fortress (needs Epona)."},
+      {"id": "oot.u.bomb-bag-40", "name": "Biggest Bomb Bag (40 bombs)", "group": "Capacity", "detail": "Win Bombchu Bowling twice as a child."},
       {"id": "oot.u.bomb-bag-30", "name": "Bigger Bomb Bag (30 bombs)", "detail": "First upgrade, from 20. Comes from a rolling Goron.", "group": "Capacity"},
       {"id": "oot.u.bullet-bag-40", "name": "Bigger Bullet Bag (40 seeds)", "detail": "First upgrade, from 30. A Lost Woods target challenge.", "group": "Capacity"},
       {"id": "oot.u.sticks-20", "name": "Carry 20 Deku Sticks", "detail": "First upgrade, from 10. Sold by a Business Scrub.", "group": "Capacity"},
       {"id": "oot.u.nuts-30", "name": "Carry 30 Deku Nuts", "detail": "First upgrade, from 20. Sold by a Business Scrub.", "group": "Capacity"},
-      {"id": "oot.u.bullet-bag-50", "name": "Biggest Bullet Bag (50 seeds)", "group": "Capacity"},
-      {"id": "oot.u.sticks-30", "name": "Carry 30 Deku Sticks", "group": "Capacity"},
-      {"id": "oot.u.nuts-40", "name": "Carry 40 Deku Nuts", "group": "Capacity"}
+      {"id": "oot.u.bullet-bag-50", "name": "Biggest Bullet Bag (50 seeds)", "group": "Capacity", "detail": "Clear the Castle Town shooting gallery as a child. One guide swaps this tier with the Lost Woods target."},
+      {"id": "oot.u.sticks-30", "name": "Carry 30 Deku Sticks", "group": "Capacity", "detail": "Wear the Skull Mask at the Lost Woods Forest Stage."},
+      {"id": "oot.u.nuts-40", "name": "Carry 40 Deku Nuts", "group": "Capacity", "detail": "Wear the Mask of Truth at the Lost Woods Forest Stage."},
+      {"id": "oot.u.capacity-all-12", "name": "All 12 capacity upgrades", "detail": "Two each for wallet, quiver, bombs, seeds, sticks and nuts. Only the wallets must come in order.", "group": "Capacity"}
     ]}
   ]
 }

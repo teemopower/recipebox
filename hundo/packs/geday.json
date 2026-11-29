@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 6,
-  "updated": "Nov 27, 2026",
+  "version": 7,
+  "updated": "Nov 28, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added Act 4 Supply Caches and Secondary Objective goals.",
+  "news": "Added Supply Cache goals for Acts 2, 3 and 5 and the every-weapon-type goal.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -27,7 +27,7 @@
       {"id": "geday.c.act-5-collectibles", "name": "Act 5 collectibles", "detail": "All 12. The last few are handed to you by story events."},
       {"id": "geday.c.all-140-collectibles", "name": "All 140 collectibles", "detail": "Unlocks the collectibles achievement. Any difficulty counts."}
     ]},
-    {"id": "extras", "name": "Hard Cases & side goals", "icon": "star", "note": "Side content in the bigger, more open chapters. Hard Case totals per early guides: 125 (Act 2: 36, Act 3: 38, Act 4: 46, Act 5: 5).", "items": [
+    {"id": "extras", "name": "Hard Cases & side goals", "icon": "star", "note": "Side content in the bigger, more open chapters. Hard Case totals per early guides: 125 (Act 2: 36, Act 3: 38, Act 4: 46, Act 5: 5). Supply Caches (per Vandal): Act 2: 11, Act 3: 8, Act 4: 13, Act 5: 4-5.", "items": [
       {"id": "geday.x.every-hard-case", "name": "All 125 Hard Cases", "detail": "Unlocks the Hard Case achievement (any difficulty, no combat needed). Each case holds a mod or mod slot; fit them at a Supply Cache. None in Act 1."},
       {"id": "geday.x.hard-cases-act2", "name": "Act 2: all 36 Hard Cases", "detail": "Per early guides (one chapter-by-chapter guide counts 35)."},
       {"id": "geday.x.hard-cases-act3", "name": "Act 3: all 38 Hard Cases", "detail": "One chapter-by-chapter guide counts 39."},
@@ -37,8 +37,11 @@
       {"id": "geday.x.secondary-act2", "name": "Act 2: all 7 Secondary Objectives", "detail": "All in the act's open-district chapter."},
       {"id": "geday.x.secondary-act3", "name": "Act 3: all 3 Secondary Objectives", "detail": "All in the act's open-district chapter."},
       {"id": "geday.x.secondary-act4", "name": "Act 4: every Secondary Objective", "detail": "Spread over two open-district chapters; early guides list at least 6."},
-      {"id": "geday.x.every-supply-cache", "name": "Every Supply Cache", "detail": "Unlock every Supply Cache item in the campaign."},
+      {"id": "geday.x.every-supply-cache", "name": "Every Supply Cache", "detail": "Unlock every Supply Cache item in the campaign. 36 per the in-game War Journal; one guide found 37. The first one is in Act 2, so Act 1 has none."},
+      {"id": "geday.x.supply-act2-11", "name": "Act 2: find all 11 Supply Caches", "detail": "Nine are in the open-district chapter. One opens only after a certain objective there, so finish them all before leaving."},
+      {"id": "geday.x.supply-act3-8", "name": "Act 3: find all 8 Supply Caches", "detail": "Spread over five of the act's six chapters."},
       {"id": "geday.x.supply-act4-13", "name": "Act 4: find all 13 Supply Caches", "detail": "Per a Spanish-language guide (Vandal), spread over five of the act's six chapters."},
+      {"id": "geday.x.supply-act5", "name": "Act 5: find all Supply Caches", "detail": "The War Journal says 4, but one guide found 5, all in the last two chapters."},
       {"id": "geday.x.general-mod-slot", "name": "Earn a General Mod Slot from a Secondary Objective", "detail": "Some objectives open an extra mod slot on a weapon instead of a single mod."},
       {"id": "geday.x.stay-in-area", "name": "Finish a Secondary Objective without leaving the mission area", "detail": "Leaving the area fails it. If a civilian dies it can still count as done."}
     ]},
@@ -84,7 +87,8 @@
       {"id": "geday.g.campaign", "name": "Finish the campaign on any difficulty", "detail": ""},
       {"id": "geday.g.insane-full", "name": "Insane run with every side mission and hidden item", "detail": "The big campaign capstone."},
       {"id": "geday.g.dead-serious", "name": "The full grind capstone", "detail": "100% campaign on Insane, 25,000 Versus kills, max player level and all four classes maxed."},
-      {"id": "geday.g.1-000-gamerscore", "name": "1,000 Gamerscore", "detail": "Every achievement, including Horde and Versus."}
+      {"id": "geday.g.1-000-gamerscore", "name": "1,000 Gamerscore", "detail": "Every achievement, including Horde and Versus."},
+      {"id": "geday.g.quartermaster", "name": "Pick up every weapon, grenade and Tactical Gear type", "detail": "At least one of each primary, secondary, sidearm and grenade, plus all Tactical Gear. Tied to an achievement."}
     ]}
   ]
 }

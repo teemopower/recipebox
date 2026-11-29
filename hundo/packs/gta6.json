@@ -2,11 +2,11 @@
   "id": "gta6",
   "title": "GTA VI",
   "subtitle": "Leonida checklist",
-  "version": 9,
-  "updated": "Nov 27, 2026",
+  "version": 10,
+  "updated": "Nov 28, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.",
   "colors": ["#FF4FA3", "#FF9F43"],
-  "news": "Added fences, marked-bill and money goals; collectibles note now says 111 meteorites.",
+  "news": "Added five more activities to try: wrestling, dirt bikes, e-scooters, clubbing and TV.",
   "categories": [
     {"id": "explore", "name": "Explore Leonida", "icon": "map", "note": "The six regions Rockstar has shown, plus named spots in Vice City.", "items": [
       {"id": "gta6.r.vice-city", "name": "Reach Vice City", "detail": "The neon, beach-and-nightlife heart of Leonida.", "group": "Regions"},
@@ -39,7 +39,12 @@
       {"id": "gta6.a.pool", "name": "Play a game of pool", "group": "Leisure"},
       {"id": "gta6.a.minigolf", "name": "Finish a round of mini golf", "group": "Leisure"},
       {"id": "gta6.a.arcade", "name": "Beat an arcade game", "group": "Leisure"},
-      {"id": "gta6.a.bowling", "name": "Go bowling", "group": "Leisure"}
+      {"id": "gta6.a.bowling", "name": "Go bowling", "group": "Leisure"},
+      {"id": "gta6.a.wrestling", "name": "Step into a backyard wrestling ring", "detail": "Spotted in previews; try a bout.", "group": "Leisure"},
+      {"id": "gta6.a.dirtbike", "name": "Ride a dirt bike course", "detail": "Off-road tracks show up in previews.", "group": "Leisure"},
+      {"id": "gta6.a.scooter", "name": "Rent an e-scooter", "detail": "Rentable scooters around Vice City.", "group": "Leisure"},
+      {"id": "gta6.a.nightclub", "name": "Spend a night at a club", "group": "Leisure"},
+      {"id": "gta6.a.tv", "name": "Sit down and watch some TV", "detail": "Leonida has its own shows and ads.", "group": "Leisure"}
     ]},
     {"id": "story", "name": "Story missions", "icon": "movie", "note": "Five chapters, about 93 story missions in total (early count from launch-week guides). Spoiler-free: chapters only, no mission names.", "items": [
       {"id": "gta6.s.ch1", "name": "Finish Chapter 1", "group": "Main story"},

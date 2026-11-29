@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 4,
-  "updated": "Nov 27, 2026",
+  "version": 5,
+  "updated": "Nov 28, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Added Special Techniques and New Game+ Adaptation goals.",
+  "news": "Added all-15 trial, secret-trial Adamantium and every-trial Adamantium goals.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -30,7 +30,7 @@
       {"id": "wolv.w.whisky-bottles-15-20", "name": "Whisky Bottles 15/20", "detail": "Each bottle also builds your Adaptation progress."},
       {"id": "wolv.w.whisky-bottles-20-20", "name": "Whisky Bottles 20/20", "detail": "All 20 found."}
     ]},
-    {"id": "doors", "name": "Nightmare Doors", "icon": "trophy", "note": "14 Nightmare Doors, each one a trial.", "items": [
+    {"id": "doors", "name": "Nightmare Doors", "icon": "trophy", "note": "14 Nightmare Doors, each one a trial: timed traversal, combat and score gauntlets. None missable; replay any of them later.", "items": [
       {"id": "wolv.n.nightmare-doors-2-14", "name": "Nightmare Doors 2/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-4-14", "name": "Nightmare Doors 4/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-6-14", "name": "Nightmare Doors 6/14", "detail": "Clear the trial behind each door."},
@@ -60,7 +60,10 @@
       {"id": "wolv.g.hit-rage-tier-3", "name": "Hit Rage Tier 3", "detail": "Fill the rage meter all the way."},
       {"id": "wolv.g.level-36", "name": "Reach player level 36", "detail": "Finishing the story gets you close; replay missions for the rest."},
       {"id": "wolv.g.secret-trial", "name": "Clear the secret 15th Nightmare Trial", "detail": "Bronze or better on all 14 trials opens it after the story."},
+      {"id": "wolv.g.all-15-trials", "name": "Bronze or better on all 15 Nightmare Trials", "detail": "The 14 doors plus the secret one. Tied to a trophy (guides word it slightly differently)."},
       {"id": "wolv.g.adamantium", "name": "Earn an Adamantium rating in a Nightmare Trial", "detail": "Any one trial is enough."},
+      {"id": "wolv.g.secret-adamantium", "name": "Adamantium on the secret 15th trial", "detail": "A gauntlet with a 45,000-point target (the door gauntlets need 40,000)."},
+      {"id": "wolv.g.adamantium-all", "name": "Adamantium on every Nightmare Trial", "detail": "Not needed for trophies, just bragging rights. Traversal and combat targets are about 45-55 seconds."},
       {"id": "wolv.g.new-game-plus", "name": "Start New Game+", "detail": "Unlocks after the story."},
       {"id": "wolv.g.techniques-6", "name": "Unlock all 6 Special Techniques", "detail": "They unlock as you level up, the last at level 25. Only 4 can be equipped at once."},
       {"id": "wolv.g.techniques-maxed", "name": "Fully upgrade all 6 Special Techniques", "detail": "Each has two upgrades."},
