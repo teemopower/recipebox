@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 7,
-  "updated": "Nov 28, 2026",
+  "version": 8,
+  "updated": "Nov 29, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added the first quiver upgrade, an all-12 capacity goal and how to earn each top tier.",
+  "news": "Added Heart Containers, Great Fairy fountains, all 8 masks and a two-era chest.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -57,6 +57,7 @@
       {"id": "oot.h.defeat-morpha", "name": "Defeat Morpha", "detail": "Boss of the Water Temple; drops a Heart Container.", "group": "Boss Heart Containers"},
       {"id": "oot.h.defeat-bongo-bongo", "name": "Defeat Bongo Bongo", "detail": "Boss of the Shadow Temple; drops a Heart Container.", "group": "Boss Heart Containers"},
       {"id": "oot.h.defeat-twinrova", "name": "Defeat Twinrova", "detail": "Boss of the Spirit Temple; drops a Heart Container.", "group": "Boss Heart Containers"},
+      {"id": "oot.h.containers-8", "name": "All 8 Heart Containers", "detail": "One from each dungeon boss."},
       {"id": "oot.h.heart-pieces-4-36", "name": "Heart Pieces 4/36", "detail": "Every 4 pieces add a heart. That's heart 1 of 9 from pieces.", "group": "Pieces of Heart"},
       {"id": "oot.h.heart-pieces-8-36", "name": "Heart Pieces 8/36", "detail": "Every 4 pieces add a heart. That's heart 2 of 9 from pieces.", "group": "Pieces of Heart"},
       {"id": "oot.h.heart-pieces-12-36", "name": "Heart Pieces 12/36", "detail": "Every 4 pieces add a heart. That's heart 3 of 9 from pieces.", "group": "Pieces of Heart"},
@@ -78,6 +79,8 @@
     {"id": "quests", "name": "Side quests & mini games", "icon": "star", "note": "The side content a full file picks up along the way.", "items": [
       {"id": "oot.q.epona", "name": "Win Epona from Lon Lon Ranch", "group": "Side quests"},
       {"id": "oot.q.mask-of-truth", "name": "Finish the Happy Mask Shop chain", "detail": "Ends with the Mask of Truth.", "group": "Side quests"},
+      {"id": "oot.q.masks-8", "name": "Borrow all 8 masks", "detail": "From the Happy Mask Shop chain.", "group": "Side quests"},
+      {"id": "oot.q.great-fairies-6", "name": "Visit all 6 Great Fairy fountains", "detail": "In the remake each asks for a Rupee offering, 1,175 in total per early guides.", "group": "Side quests"},
       {"id": "oot.q.big-poes-10", "name": "Find all 10 Big Poes", "detail": "Sell 5 for a bottle; all 10 pay out a big Rupee bonus.", "group": "Side quests"},
       {"id": "oot.q.magic-beans-10", "name": "Plant all 10 magic beans", "group": "Side quests"},
       {"id": "oot.q.lost-dog", "name": "Return the lost dog in Castle Town", "group": "Side quests"},
@@ -102,7 +105,8 @@
       {"id": "oot.q.hall-trial-stones", "name": "Clear the Trial of the Spiritual Stones", "detail": "The three childhood dungeon bosses back to back. Health carries over between fights.", "group": "Side quests"},
       {"id": "oot.q.hall-trial-sages", "name": "Clear the Trial of the Five Sages", "detail": "The five adult dungeon bosses back to back.", "group": "Side quests"},
       {"id": "oot.q.hall-trial-hero", "name": "Clear the final Hall trial", "detail": "Every boss in a row, ending with the last battles. Opens only after you finish the story.", "group": "Side quests"},
-      {"id": "oot.q.hall-trophies", "name": "Earn all 3 trial trophies", "detail": "Each cleared trial puts a trophy in Link's house in Kokiri Forest.", "group": "Side quests"}
+      {"id": "oot.q.hall-trophies", "name": "Earn all 3 trial trophies", "detail": "Each cleared trial puts a trophy in Link's house in Kokiri Forest.", "group": "Side quests"},
+      {"id": "oot.q.valley-chest", "name": "Open the locked chest by the Gerudo Valley road", "detail": "Check it as an adult first, then come back as a child.", "group": "Side quests"}
     ]},
     {"id": "items", "name": "Items", "icon": "sports", "note": "Every item for your item screen.", "items": [
       {"id": "oot.i.fairy-ocarina", "name": "Fairy Ocarina", "detail": "Saria's gift as you leave the forest.", "group": "Ocarinas"},

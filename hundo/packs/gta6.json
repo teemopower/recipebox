@@ -2,11 +2,11 @@
   "id": "gta6",
   "title": "GTA VI",
   "subtitle": "Leonida checklist",
-  "version": 10,
-  "updated": "Nov 28, 2026",
+  "version": 11,
+  "updated": "Nov 29, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.",
   "colors": ["#FF4FA3", "#FF9F43"],
-  "news": "Added five more activities to try: wrestling, dirt bikes, e-scooters, clubbing and TV.",
+  "news": "Added 13 drug labs and Silver/Gold trophy goals; fixed the video games item and added 100% weights.",
   "categories": [
     {"id": "explore", "name": "Explore Leonida", "icon": "map", "note": "The six regions Rockstar has shown, plus named spots in Vice City.", "items": [
       {"id": "gta6.r.vice-city", "name": "Reach Vice City", "detail": "The neon, beach-and-nightlife heart of Leonida.", "group": "Regions"},
@@ -57,7 +57,7 @@
       {"id": "gta6.s.rider-line", "name": "Finish a second five-job side quest line", "detail": "Another hidden side-character trophy.", "group": "Side stories"},
       {"id": "gta6.s.treasure-line", "name": "Finish the treasure-recovery side quest line", "detail": "Tied to the shipwreck hunt. Hidden trophy.", "group": "Side stories"},
       {"id": "gta6.s.labs-line", "name": "Finish the lab-busting side quest line", "detail": "Its last job earns a hidden trophy.", "group": "Side stories"},
-      {"id": "gta6.s.moses-deliveries", "name": "Finish the car delivery jobs for Moses", "detail": "These count as optional tasks toward 100%.", "group": "Side stories"}
+      {"id": "gta6.s.moses-deliveries", "name": "Finish the car delivery jobs for Moses", "detail": "6 cars, delivered in a set order. These count as optional tasks toward 100%.", "group": "Side stories"}
     ]},
     {"id": "collectibles", "name": "Collectibles", "icon": "star", "note": "Totals from launch-week guides: 18 card sets (480 cards), 397 stunts, 80 challenges, 125 flamingos, 33 underwater finds, 34 reads, 111 meteorite chunks. Where 100% needs fewer than all, both goals are listed. Counts get corrected if guides change them.", "items": [
       {"id": "gta6.c.cards-1", "name": "Complete a Collectible Card set", "group": "Cards"},
@@ -138,14 +138,15 @@
       {"id": "gta6.h.pool-7", "name": "Beat all 7 pool opponents", "detail": "", "group": "Activities"},
       {"id": "gta6.h.minigolf-2", "name": "Finish 2 of the 3 mini golf courses", "group": "Activities"},
       {"id": "gta6.h.minigolf-3", "name": "Finish all 3 mini golf courses", "detail": "The two full golf courses don't count.", "group": "Activities"},
-      {"id": "gta6.h.arcade-4", "name": "Play all 4 arcade video games", "group": "Activities"},
+      {"id": "gta6.h.arcade-4", "name": "Play all 4 video games", "group": "Activities", "detail": "Three on the home console and one at the arcade cabinets, per gtaboss."},
       {"id": "gta6.h.playlists-2", "name": "Unlock both unique playlists", "group": "Style"},
       {"id": "gta6.h.styles-70", "name": "Collect 70 of the 79 styles", "group": "Style"},
       {"id": "gta6.h.styles-79", "name": "Collect all 79 styles", "detail": "", "group": "Style"},
       {"id": "gta6.h.jason-13", "name": "Scan all 13 of Jason's magazine styles", "detail": "", "group": "Style"},
       {"id": "gta6.h.lucia-15", "name": "Scan all 15 of Lucia's magazine styles", "detail": "", "group": "Style"},
       {"id": "gta6.h.tattoos-17", "name": "Scan all 17 magazine tattoos", "detail": "", "group": "Style"},
-      {"id": "gta6.h.watches-34", "name": "Collect all 34 luxury watches", "detail": "They can also be sold.", "group": "Style"}
+      {"id": "gta6.h.watches-34", "name": "Collect all 34 luxury watches", "detail": "They can also be sold.", "group": "Style"},
+      {"id": "gta6.h.labs-13", "name": "Bust all 13 drug labs", "detail": "The lab-busting contact's locations, per gtaboss's checklist.", "group": "Crime"}
     ]},
     {"id": "vehicles", "name": "Vehicle collection", "icon": "car", "note": "Garage goals from the official trophy list. Add your own favorite cars too.", "items": [
       {"id": "gta6.v.discover-25", "name": "Discover 25 vehicles", "group": "Discover"},
@@ -161,7 +162,7 @@
       {"id": "gta6.v.garage-spots-18", "name": "Fill all 18 vehicle spots", "detail": "16 spots across the base-game garages plus 2 personal-vehicle spots.", "group": "Garage"},
       {"id": "gta6.v.bonus-garages-3", "name": "Own the 3 edition bonus garages", "detail": "One each from GTA+, the Ultimate Edition and the pre-order bonus. Skip if you don't have them.", "group": "Garage"},
       {"id": "gta6.v.safehouses-5", "name": "Unlock all 5 safehouses", "detail": "They open up with story progress; safehouses can't be bought.", "group": "Garage"},
-      {"id": "gta6.v.randy-16", "name": "Tick off all 16 cars on Randy's wish list", "group": "Garage"},
+      {"id": "gta6.v.randy-16", "name": "Tick off all 16 cars on Randy's wish list", "group": "Garage", "detail": "Some checklists list 15 cars."},
       {"id": "gta6.v.showroom", "name": "Crash out of a vehicle showroom", "detail": "Through the window, not the door.", "group": "Just for fun"}
     ]},
     {"id": "trophies", "name": "Trophies & achievements", "icon": "trophy", "note": "55 trophies: 1 Platinum, 2 Gold, 6 Silver, 46 Bronze (28 hidden). All single-player. One playthrough with no mission replay or New Game+; free roam continues after the story. Cheats turn off trophies and saving. Guides put the Platinum at about 200 hours. Written in our own words.", "items": [
@@ -189,8 +190,10 @@
       {"id": "gta6.t.repeat-robbery", "name": "Rob the same payday loan store a second time and escape on foot", "detail": "Opens up later in the story.", "group": "Crime"},
       {"id": "gta6.t.launder", "name": "Launder $250,000 in Marked Bills", "detail": "Sell marked bills through fences. Per KeenGamer it also counts toward 100%.", "group": "Money"},
       {"id": "gta6.t.spend", "name": "Spend $100,000 in shops", "group": "Money"},
-      {"id": "gta6.t.hundo", "name": "Reach 100% completion", "group": "The big ones"},
-      {"id": "gta6.t.platinum", "name": "Unlock the Platinum", "detail": "PlayStation only. On Xbox, unlock every achievement.", "group": "The big ones"}
+      {"id": "gta6.t.hundo", "name": "Reach 100% completion", "detail": "Story is worth 50%, tasks 27%, exploration and activities 20%, discovery 3% (per gtaboss).", "group": "The big ones"},
+      {"id": "gta6.t.platinum", "name": "Unlock the Platinum", "detail": "PlayStation only. On Xbox, unlock every achievement.", "group": "The big ones"},
+      {"id": "gta6.t.silver-6", "name": "Earn all 6 Silver trophies", "group": "The big ones"},
+      {"id": "gta6.t.gold-2", "name": "Earn both Gold trophies", "group": "The big ones"}
     ]}
   ]
 }
