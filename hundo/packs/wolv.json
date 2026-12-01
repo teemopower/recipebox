@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 6,
-  "updated": "Nov 29, 2026",
+  "version": 7,
+  "updated": "Nov 30, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Added first suit, wild Nightmare Door and Silver/Gold trophy goals; 20-suit trophy confirmed.",
+  "news": "Notes now cover the patch toggles for scent trails, crate clues and door roots.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -15,7 +15,7 @@
       {"id": "wolv.s.back-to-madripoor", "name": "Back to Madripoor", "detail": "Your second visit to the island."},
       {"id": "wolv.s.roll-the-credits", "name": "Roll the credits", "detail": "Finish the main story."}
     ]},
-    {"id": "crates", "name": "Material Crates", "icon": "list", "note": "68 crates in all. Equip the Crate Finder adaptation to spot them through walls.", "items": [
+    {"id": "crates", "name": "Material Crates", "icon": "list", "note": "68 crates in all. Equip the Crate Finder adaptation to spot them through walls. Update 1.001.006 (Sep 25) added a toggle for the crates' audio clues.", "items": [
       {"id": "wolv.c.material-crates-10-68", "name": "Material Crates 10/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-20-68", "name": "Material Crates 20/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-30-68", "name": "Material Crates 30/68", "detail": "Keep going: crates feed your upgrades."},
@@ -24,13 +24,13 @@
       {"id": "wolv.c.material-crates-60-68", "name": "Material Crates 60/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-68-68", "name": "Material Crates 68/68", "detail": "All 68 found."}
     ]},
-    {"id": "whisky", "name": "Whisky Bottles", "icon": "star", "note": "20 bottles. Finding all of them unlocks a suit.", "items": [
+    {"id": "whisky", "name": "Whisky Bottles", "icon": "star", "note": "20 bottles. Finding all of them unlocks a suit. The bottles' scent trails can be switched off in Senses settings (update 1.001.006).", "items": [
       {"id": "wolv.w.whisky-bottles-5-20", "name": "Whisky Bottles 5/20", "detail": "Each bottle also builds your Adaptation progress."},
       {"id": "wolv.w.whisky-bottles-10-20", "name": "Whisky Bottles 10/20", "detail": "Each bottle also builds your Adaptation progress."},
       {"id": "wolv.w.whisky-bottles-15-20", "name": "Whisky Bottles 15/20", "detail": "Each bottle also builds your Adaptation progress."},
       {"id": "wolv.w.whisky-bottles-20-20", "name": "Whisky Bottles 20/20", "detail": "All 20 found."}
     ]},
-    {"id": "doors", "name": "Nightmare Doors", "icon": "trophy", "note": "14 Nightmare Doors, each one a trial: timed traversal, combat and score gauntlets. None missable; replay any of them later.", "items": [
+    {"id": "doors", "name": "Nightmare Doors", "icon": "trophy", "note": "14 Nightmare Doors, each one a trial: timed traversal, combat and score gauntlets. None missable; replay any of them later. Door roots can be toggled off too (update 1.001.006).", "items": [
       {"id": "wolv.n.nightmare-doors-2-14", "name": "Nightmare Doors 2/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-4-14", "name": "Nightmare Doors 4/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-6-14", "name": "Nightmare Doors 6/14", "detail": "Clear the trial behind each door."},
@@ -54,7 +54,7 @@
       {"id": "wolv.f.toilet", "name": "Find the fancy toilet in a Tokyo bar", "group": "Just for fun"},
       {"id": "wolv.f.diary", "name": "Read the diary hidden in a Canada mission", "group": "Just for fun"}
     ]},
-    {"id": "goals", "name": "Completion goals", "icon": "sports", "note": "The big milestones for a full file.", "items": [
+    {"id": "goals", "name": "Completion goals", "icon": "sports", "note": "The big milestones for a full file. No DLC or new-content updates yet: patches through 1.002.001 only added toggles and fixes.", "items": [
       {"id": "wolv.g.all-102-collectibles", "name": "All 102 collectibles", "detail": "68 crates, 20 bottles and 14 Nightmare Doors."},
       {"id": "wolv.g.adaptation-level-10", "name": "Adaptation Level 10", "detail": "Max out Logan's adaptations."},
       {"id": "wolv.g.hit-rage-tier-3", "name": "Hit Rage Tier 3", "detail": "Fill the rage meter all the way."},

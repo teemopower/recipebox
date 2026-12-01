@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 8,
-  "updated": "Nov 29, 2026",
+  "version": 9,
+  "updated": "Nov 30, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added the 257-secret-area goal, per-area secret counts, walls, levers, smash floors and a mirror trophy.",
+  "news": "Added Refined/Masterpiece family goals, the legendary sword-and-shield quest and an optional boss.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -27,11 +27,14 @@
       {"id": "cvbc.b.encounters-18", "name": "Win all 18 boss fights", "detail": "Includes the four rematches. Notre-Dame has the most."}
     ]},
     {"id": "collect", "name": "Collections", "icon": "list", "note": "The collections that count toward 100%.", "items": [
-      {"id": "cvbc.c.every-weapon", "name": "Every weapon", "detail": "All 28 weapons: 7 types with 4 each.", "group": "Gear"},
+      {"id": "cvbc.c.every-weapon", "name": "All 28 weapons", "detail": "7 families with 4 each (Ordinary, Refined, Masterpiece, Legendary). The starting sword counts. Trophy goal.", "group": "Gear"},
+      {"id": "cvbc.c.refined-all", "name": "A Refined weapon in all 7 families", "detail": "", "group": "Gear"},
+      {"id": "cvbc.c.masterpiece-all", "name": "A Masterpiece weapon in all 7 families", "detail": "", "group": "Gear"},
       {"id": "cvbc.c.weapon-families", "name": "A weapon from each of the 7 families", "group": "Gear"},
       {"id": "cvbc.c.legendary", "name": "Get a Legendary weapon", "group": "Gear", "detail": "Rarity tiers go Ordinary, Refined, Masterpiece, Legendary."},
       {"id": "cvbc.c.masterpiece", "name": "Get a Masterpiece weapon", "detail": "The tier just below Legendary.", "group": "Gear"},
       {"id": "cvbc.c.legendary-all", "name": "A Legendary weapon in all 7 families", "group": "Gear"},
+      {"id": "cvbc.c.sword-shield-legend", "name": "Finish the long quest for the legendary sword and shield", "detail": "An endgame, multi-step hunt. Not tied to any edition.", "group": "Gear"},
       {"id": "cvbc.c.outfits-7", "name": "Own all 7 outfits", "detail": "1 default, 3 you can earn, 3 from editions or pre-order. Outfits don't count toward 100%.", "group": "Gear"},
       {"id": "cvbc.c.outfits-earned", "name": "Earn the 3 free outfits", "detail": "One from a classic code, one from an ending, one from a secret duel in Notre-Dame.", "group": "Gear"},
       {"id": "cvbc.c.every-relic", "name": "All 44 Relics", "detail": "Per the latest detailed guides: 18 in Paris, 26 in the castle. 41 have effects and 3 Eyes only open a door; one is a Midnight Edition bonus. Early guides said 40. You can equip 3 at once.", "group": "Gear"},
@@ -73,6 +76,7 @@
       {"id": "cvbc.x.gate-of-flesh", "name": "Open the Gate of Flesh", "detail": "Needs all three Eye relics.", "group": "Secrets"},
       {"id": "cvbc.x.konami-code", "name": "Enter the classic code on the main menu", "detail": "The famous up-up-down-down code unlocks an outfit.", "group": "Secrets"},
       {"id": "cvbc.x.secret-arena", "name": "Find the secret arena", "detail": "Holds a Legendary fist weapon.", "group": "Secrets"},
+      {"id": "cvbc.x.optional-knight", "name": "Beat the optional boss who guards a legendary sword", "detail": "", "group": "Secrets"},
       {"id": "cvbc.x.revisit", "name": "Go back for the chests you couldn't reach", "detail": "Several areas hide weapon chests that need later moves such as Double Jump. Grab any boss-room drop before leaving.", "group": "Secrets"},
       {"id": "cvbc.x.candles-666", "name": "Destroy 666 candles", "detail": "1,538 in the whole castle.", "group": "Trophy goals"},
       {"id": "cvbc.x.distance", "name": "Travel 19.86 km in total", "group": "Trophy goals"},

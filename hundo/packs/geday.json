@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 8,
-  "updated": "Nov 29, 2026",
+  "version": 9,
+  "updated": "Nov 30, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Secondary Objectives now total 17 (Act 4: 7); added mod slot, Tactical Gear mod and Chapter Replay goals.",
+  "news": "Added Horde Siege maps, mission types, ten-wave and class-level goals.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -57,8 +57,11 @@
       {"id": "geday.f.wretch", "name": "Get even with an Armored Wretch that stunned you", "detail": ""},
       {"id": "geday.f.struggle", "name": "Save a teammate stuck wrestling a Locust", "detail": "Needs a second player."}
     ]},
-    {"id": "horde", "name": "Horde Siege", "icon": "sports", "note": "The co-op wave mode holds about a third of the achievements. Grind goals add up across matches.", "items": [
+    {"id": "horde", "name": "Horde Siege", "icon": "sports", "note": "The co-op wave mode holds about a third of the achievements. Grind goals add up across matches. Up to 12 players in three squads of four, on 3 launch maps, with 4 classes (30 levels each).", "items": [
       {"id": "geday.h.missions-50", "name": "Survive 50 Horde missions", "detail": "Infantry difficulty or higher."},
+      {"id": "geday.h.maps-3", "name": "Play all 3 Horde Siege maps", "detail": "Three Kalona maps at launch; more are planned."},
+      {"id": "geday.h.mission-types-3", "name": "Play every mission type: Blitz, Siege and Horde", "detail": ""},
+      {"id": "geday.h.waves-10", "name": "Hold out through all ten waves of a Horde mission", "detail": ""},
       {"id": "geday.h.secondary-100", "name": "Finish 100 Horde secondary objectives", "detail": "Horde side objectives pay out weapon parts, perks and Energy."},
       {"id": "geday.h.invasions-25", "name": "Clear 25 Invasion Events", "detail": "Any difficulty."},
       {"id": "geday.h.allfather", "name": "Extract on Allfather with the whole squad alive", "detail": "The top difficulty. Bring a steady team."},
@@ -76,8 +79,9 @@
       {"id": "geday.h.raven", "name": "Take a close look under a Raven", "detail": "A secret one. Look around the dropship."},
       {"id": "geday.h.kills-50k", "name": "Kill 50,000 enemies", "detail": "Any difficulty. The longest grind."},
       {"id": "geday.h.level-100", "name": "Reach player level 100 and Re-Up", "detail": "Re-Up is the prestige reset."},
+      {"id": "geday.h.class-30", "name": "Take one class to level 30", "detail": "Each class levels on its own from Horde Siege missions."},
       {"id": "geday.h.final-reup", "name": "Re-Up for the last time", "detail": ""},
-      {"id": "geday.h.classes", "name": "Max out Assault, Breacher, Marksman and Medic", "detail": ""}
+      {"id": "geday.h.classes", "name": "Max out Assault, Breacher, Marksman and Medic", "detail": "All 4 classes to their level cap (30 at launch)."}
     ]},
     {"id": "versus", "name": "Versus", "icon": "trophy", "note": "Four achievements need online PvP.", "items": [
       {"id": "geday.v.demolition", "name": "Let a planted Demolition bomb go off", "detail": ""},

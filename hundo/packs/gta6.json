@@ -2,11 +2,11 @@
   "id": "gta6",
   "title": "GTA VI",
   "subtitle": "Leonida checklist",
-  "version": 11,
-  "updated": "Nov 29, 2026",
+  "version": 12,
+  "updated": "Nov 30, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.",
   "colors": ["#FF4FA3", "#FF9F43"],
-  "news": "Added 13 drug labs and Silver/Gold trophy goals; fixed the video games item and added 100% weights.",
+  "news": "Added Mod Shop goals (12 standard, 14 total) and the Ultimate Edition stores and raid.",
   "categories": [
     {"id": "explore", "name": "Explore Leonida", "icon": "map", "note": "The six regions Rockstar has shown, plus named spots in Vice City.", "items": [
       {"id": "gta6.r.vice-city", "name": "Reach Vice City", "detail": "The neon, beach-and-nightlife heart of Leonida.", "group": "Regions"},
@@ -146,7 +146,9 @@
       {"id": "gta6.h.lucia-15", "name": "Scan all 15 of Lucia's magazine styles", "detail": "", "group": "Style"},
       {"id": "gta6.h.tattoos-17", "name": "Scan all 17 magazine tattoos", "detail": "", "group": "Style"},
       {"id": "gta6.h.watches-34", "name": "Collect all 34 luxury watches", "detail": "They can also be sold.", "group": "Style"},
-      {"id": "gta6.h.labs-13", "name": "Bust all 13 drug labs", "detail": "The lab-busting contact's locations, per gtaboss's checklist.", "group": "Crime"}
+      {"id": "gta6.h.labs-13", "name": "Bust all 13 drug labs", "detail": "The lab-busting contact's locations, per gtaboss's checklist.", "group": "Crime"},
+      {"id": "gta6.h.ultimate-shops-5", "name": "Shop at all 5 Ultimate Edition stores", "detail": "Two mod shops, a salon, a clothing store and a tattoo parlor. Standard owners can upgrade to unlock them.", "group": "Style"},
+      {"id": "gta6.h.ultimate-raid", "name": "Finish the Ultimate Edition gang raid", "detail": "A bonus side activity that comes with the Ultimate Edition.", "group": "Missions"}
     ]},
     {"id": "vehicles", "name": "Vehicle collection", "icon": "car", "note": "Garage goals from the official trophy list. Add your own favorite cars too.", "items": [
       {"id": "gta6.v.discover-25", "name": "Discover 25 vehicles", "group": "Discover"},
@@ -157,6 +159,9 @@
       {"id": "gta6.v.standout-280", "name": "Scan all 280 standout vehicles", "detail": "Not needed for 100%.", "group": "Discover"},
       {"id": "gta6.v.all-557", "name": "Scan all 557 vehicles", "detail": "Base models plus standouts.", "group": "Discover"},
       {"id": "gta6.v.wyman-5", "name": "Collect all 5 of Wyman's cars", "detail": "Ultimate Edition only.", "group": "Garage"},
+      {"id": "gta6.v.mod-shops-12", "name": "Visit all 12 standard Mod Shops", "detail": "The map's Mod Shops counter tracks them (PowerPyx).", "group": "Garage"},
+      {"id": "gta6.v.mod-shops-14", "name": "Visit all 14 Mod Shops", "detail": "Two of the 14 are Ultimate Edition only.", "group": "Garage"},
+      {"id": "gta6.v.tune-car", "name": "Tune a car at a Mod Shop", "detail": "", "group": "Garage"},
       {"id": "gta6.v.register-10", "name": "Register 10 vehicles in the Scooter Bros app", "group": "Garage"},
       {"id": "gta6.v.garages-8", "name": "Buy all 8 garage properties", "group": "Garage", "detail": "Bought through the real estate app for about $160,000 in all (roughly $4k to $40k each). Owning all 8 unlocks a trophy."},
       {"id": "gta6.v.garage-spots-18", "name": "Fill all 18 vehicle spots", "detail": "16 spots across the base-game garages plus 2 personal-vehicle spots.", "group": "Garage"},
