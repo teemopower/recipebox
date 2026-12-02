@@ -2,11 +2,11 @@
   "id": "gta6",
   "title": "GTA VI",
   "subtitle": "Leonida checklist",
-  "version": 12,
-  "updated": "Nov 30, 2026",
+  "version": 13,
+  "updated": "Dec 1, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.",
   "colors": ["#FF4FA3", "#FF9F43"],
-  "news": "Added Mod Shop goals (12 standard, 14 total) and the Ultimate Edition stores and raid.",
+  "news": "Added shop goals: 19 Pay 'n' Sprays, 24 Ammu-Nations, 18 salons, 11 tattoo studios and 67 clothing stores.",
   "categories": [
     {"id": "explore", "name": "Explore Leonida", "icon": "map", "note": "The six regions Rockstar has shown, plus named spots in Vice City.", "items": [
       {"id": "gta6.r.vice-city", "name": "Reach Vice City", "detail": "The neon, beach-and-nightlife heart of Leonida.", "group": "Regions"},
@@ -148,7 +148,17 @@
       {"id": "gta6.h.watches-34", "name": "Collect all 34 luxury watches", "detail": "They can also be sold.", "group": "Style"},
       {"id": "gta6.h.labs-13", "name": "Bust all 13 drug labs", "detail": "The lab-busting contact's locations, per gtaboss's checklist.", "group": "Crime"},
       {"id": "gta6.h.ultimate-shops-5", "name": "Shop at all 5 Ultimate Edition stores", "detail": "Two mod shops, a salon, a clothing store and a tattoo parlor. Standard owners can upgrade to unlock them.", "group": "Style"},
-      {"id": "gta6.h.ultimate-raid", "name": "Finish the Ultimate Edition gang raid", "detail": "A bonus side activity that comes with the Ultimate Edition.", "group": "Missions"}
+      {"id": "gta6.h.ultimate-raid", "name": "Finish the Ultimate Edition gang raid", "detail": "A bonus side activity that comes with the Ultimate Edition.", "group": "Missions"},
+      {"id": "gta6.h.ammu-nation-24", "name": "Visit all 24 Ammu-Nations", "detail": "Each store stocks its own unique weapon variant (not needed for 100%). Per PowerPyx's map guides (Nov 20).", "group": "Style"},
+      {"id": "gta6.h.ammu-expanded", "name": "Shop at an Expanded Ammu-Nation", "detail": "Stores come in Limited, Standard, Hunting and Expanded tiers; Expanded carries the heavy weapons.", "group": "Style"},
+      {"id": "gta6.h.salons-17", "name": "Visit all 17 standard hair & beauty salons", "detail": "Beauty salons, unisex salons and barbers. Some offer signature styles. Per PowerPyx's map guides (Nov 20).", "group": "Style"},
+      {"id": "gta6.h.salons-18", "name": "Visit all 18 hair & beauty salons", "detail": "The 18th is the Ultimate Edition salon.", "group": "Style"},
+      {"id": "gta6.h.nails-makeup", "name": "Get new nails or makeup at a beauty salon", "detail": "Beauty salons add nail and makeup colors on top of haircuts.", "group": "Style"},
+      {"id": "gta6.h.tattoo-studios-10", "name": "Visit all 10 standard tattoo studios", "detail": "Each studio has its own designs. Per PowerPyx's map guides (Nov 20).", "group": "Style"},
+      {"id": "gta6.h.tattoo-studios-11", "name": "Visit all 11 tattoo studios", "detail": "The 11th is the Ultimate Edition studio.", "group": "Style"},
+      {"id": "gta6.h.clothing-types-5", "name": "Shop at all 5 types of clothing store", "detail": "Casual & street, sportswear, formal, souvenir & swimwear, and thrift.", "group": "Style"},
+      {"id": "gta6.h.clothing-67", "name": "Visit all 67 clothing stores", "detail": "Most are in Vice-Dale County. Per PowerPyx's map guides (Nov 20).", "group": "Style"},
+      {"id": "gta6.h.outfits-15", "name": "Fill all 15 saved outfit slots", "detail": "Save looks at your wardrobe; clothes can also ride in your car's trunk.", "group": "Style"}
     ]},
     {"id": "vehicles", "name": "Vehicle collection", "icon": "car", "note": "Garage goals from the official trophy list. Add your own favorite cars too.", "items": [
       {"id": "gta6.v.discover-25", "name": "Discover 25 vehicles", "group": "Discover"},
@@ -168,7 +178,9 @@
       {"id": "gta6.v.bonus-garages-3", "name": "Own the 3 edition bonus garages", "detail": "One each from GTA+, the Ultimate Edition and the pre-order bonus. Skip if you don't have them.", "group": "Garage"},
       {"id": "gta6.v.safehouses-5", "name": "Unlock all 5 safehouses", "detail": "They open up with story progress; safehouses can't be bought.", "group": "Garage"},
       {"id": "gta6.v.randy-16", "name": "Tick off all 16 cars on Randy's wish list", "group": "Garage", "detail": "Some checklists list 15 cars."},
-      {"id": "gta6.v.showroom", "name": "Crash out of a vehicle showroom", "detail": "Through the window, not the door.", "group": "Just for fun"}
+      {"id": "gta6.v.showroom", "name": "Crash out of a vehicle showroom", "detail": "Through the window, not the door.", "group": "Just for fun"},
+      {"id": "gta6.v.pay-n-spray-19", "name": "Find all 19 Pay 'n' Sprays", "detail": "Repair and repaint to lose a police search. The map's Pay 'n' Spray filter counts them. Per PowerPyx's map guides (Nov 20).", "group": "Garage"},
+      {"id": "gta6.v.respray-escape", "name": "Shake a wanted level with a respray", "detail": "Drive into a Pay 'n' Spray while the cops are looking for your car.", "group": "Garage"}
     ]},
     {"id": "trophies", "name": "Trophies & achievements", "icon": "trophy", "note": "55 trophies: 1 Platinum, 2 Gold, 6 Silver, 46 Bronze (28 hidden). All single-player. One playthrough with no mission replay or New Game+; free roam continues after the story. Cheats turn off trophies and saving. Guides put the Platinum at about 200 hours. Written in our own words.", "items": [
       {"id": "gta6.t.activities-9", "name": "Try all 9 activity types once", "group": "Activities"},
