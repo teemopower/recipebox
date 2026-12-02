@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 9,
-  "updated": "Nov 30, 2026",
+  "version": 10,
+  "updated": "Dec 1, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added magic bean buying, beanstalk rides and soft-soil Skulltula goals.",
+  "news": "Added Threads of Time tapestry goals.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -109,7 +109,9 @@
       {"id": "oot.q.hall-trial-sages", "name": "Clear the Trial of the Five Sages", "detail": "The five adult dungeon bosses back to back.", "group": "Side quests"},
       {"id": "oot.q.hall-trial-hero", "name": "Clear the final Hall trial", "detail": "Every boss in a row, ending with the last battles. Opens only after you finish the story.", "group": "Side quests"},
       {"id": "oot.q.hall-trophies", "name": "Earn all 3 trial trophies", "detail": "Each cleared trial puts a trophy in Link's house in Kokiri Forest.", "group": "Side quests"},
-      {"id": "oot.q.valley-chest", "name": "Open the locked chest by the Gerudo Valley road", "detail": "Check it as an adult first, then come back as a child.", "group": "Side quests"}
+      {"id": "oot.q.valley-chest", "name": "Open the locked chest by the Gerudo Valley road", "detail": "Check it as an adult first, then come back as a child.", "group": "Side quests"},
+      {"id": "oot.q.threads-of-time", "name": "Open the Threads of Time tapestry", "detail": "The remake's progress tapestry, unlocked early in the adventure. Main goals and side activities fill it in.", "group": "Side quests"},
+      {"id": "oot.q.threads-rumor", "name": "Fill in a tapestry piece by following a rumor", "detail": "Townsfolk rumors point to secrets that add pieces. Some pieces are missable if you skip side content.", "group": "Side quests"}
     ]},
     {"id": "items", "name": "Items", "icon": "sports", "note": "Every item for your item screen.", "items": [
       {"id": "oot.i.fairy-ocarina", "name": "Fairy Ocarina", "detail": "Saria's gift as you leave the forest.", "group": "Ocarinas"},

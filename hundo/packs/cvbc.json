@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 9,
-  "updated": "Nov 30, 2026",
+  "version": 10,
+  "updated": "Dec 1, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added Refined/Masterpiece family goals, the legendary sword-and-shield quest and an optional boss.",
+  "news": "Added relic goals for each area.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -37,7 +37,7 @@
       {"id": "cvbc.c.sword-shield-legend", "name": "Finish the long quest for the legendary sword and shield", "detail": "An endgame, multi-step hunt. Not tied to any edition.", "group": "Gear"},
       {"id": "cvbc.c.outfits-7", "name": "Own all 7 outfits", "detail": "1 default, 3 you can earn, 3 from editions or pre-order. Outfits don't count toward 100%.", "group": "Gear"},
       {"id": "cvbc.c.outfits-earned", "name": "Earn the 3 free outfits", "detail": "One from a classic code, one from an ending, one from a secret duel in Notre-Dame.", "group": "Gear"},
-      {"id": "cvbc.c.every-relic", "name": "All 44 Relics", "detail": "Per the latest detailed guides: 18 in Paris, 26 in the castle. 41 have effects and 3 Eyes only open a door; one is a Midnight Edition bonus. Early guides said 40. You can equip 3 at once.", "group": "Gear"},
+      {"id": "cvbc.c.every-relic", "name": "All 44 Relics", "detail": "Per the latest detailed guides: 18 in Paris, 26 in the castle. 41 have effects and 3 Eyes only open a door; one is a Midnight Edition bonus. Early guides said 40. You can equip 3 at once. Per area (KeenGamer): Paris 6, Cemetery 6, Catacombs 6, Main Hall 7, Notre-Dame 5, Clock Tower 5, Library 4, Hall of Mirrors 4, Master's Quarters 1.", "group": "Gear"},
       {"id": "cvbc.c.all-stat-upgrades", "name": "All stat upgrades", "detail": "48 heart fragments and 28 stat books in all.", "group": "Upgrades"},
       {"id": "cvbc.c.brave-24", "name": "All 24 Brave heart fragments", "detail": "Every 4 raise max HP.", "group": "Upgrades"},
       {"id": "cvbc.c.wise-24", "name": "All 24 Wise heart fragments", "detail": "Every 4 raise max MP.", "group": "Upgrades"},
@@ -48,7 +48,15 @@
       {"id": "cvbc.c.every-tarot-card-complete", "name": "Every Tarot Card complete", "detail": "15 cards to collect, plus the one you start with.", "group": "Arcana"},
       {"id": "cvbc.c.every-arcana-levelled", "name": "Every Arcana levelled", "detail": "All 42 Gifts across the 15 collected Arcana.", "group": "Arcana"},
       {"id": "cvbc.c.spells-15", "name": "Learn all 15 spells", "detail": "Guides count spells separately from Arcana cards. Per early guides; the total may change.", "group": "Arcana"},
-      {"id": "cvbc.c.movement-5", "name": "All 5 movement skills", "group": "Abilities"}
+      {"id": "cvbc.c.movement-5", "name": "All 5 movement skills", "group": "Abilities"},
+      {"id": "cvbc.c.relics-paris", "name": "All 6 relics in Streets of Paris", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.relics-cemetery", "name": "All 6 relics in Holy Innocents' Cemetery", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.relics-catacombs", "name": "All 6 relics in Catacombs of Paris", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.relics-main-hall", "name": "All 7 relics in the Main Hall", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.relics-notre-dame", "name": "All 5 relics in Notre-Dame", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.relics-clock-tower", "name": "All 5 relics in the Clock Tower", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.relics-library", "name": "All 4 relics in the Library", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.relics-hall-of-mirrors", "name": "All 4 relics in the Hall of Mirrors", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"}
     ]},
     {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them.", "items": [
       {"id": "cvbc.x.xp-statues", "name": "Break all 147 XP statues", "group": "Exploration"},

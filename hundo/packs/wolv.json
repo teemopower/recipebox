@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 7,
-  "updated": "Nov 30, 2026",
+  "version": 8,
+  "updated": "Dec 1, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Notes now cover the patch toggles for scent trails, crate clues and door roots.",
+  "news": "Added crate goals for each region and a chapter-select cleanup goal.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -15,14 +15,18 @@
       {"id": "wolv.s.back-to-madripoor", "name": "Back to Madripoor", "detail": "Your second visit to the island."},
       {"id": "wolv.s.roll-the-credits", "name": "Roll the credits", "detail": "Finish the main story."}
     ]},
-    {"id": "crates", "name": "Material Crates", "icon": "list", "note": "68 crates in all. Equip the Crate Finder adaptation to spot them through walls. Update 1.001.006 (Sep 25) added a toggle for the crates' audio clues.", "items": [
+    {"id": "crates", "name": "Material Crates", "icon": "list", "note": "68 crates in all. Equip the Crate Finder adaptation to spot them through walls. Update 1.001.006 (Sep 25) added a toggle for the crates' audio clues. Per allthings.how: 15 in Canada, 9 on the first Madripoor trip, 29 in Japan, 15 back in Madripoor; none are missable. All 68 unlock the Crate Collector trophy.", "items": [
       {"id": "wolv.c.material-crates-10-68", "name": "Material Crates 10/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-20-68", "name": "Material Crates 20/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-30-68", "name": "Material Crates 30/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-40-68", "name": "Material Crates 40/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-50-68", "name": "Material Crates 50/68", "detail": "Keep going: crates feed your upgrades."},
       {"id": "wolv.c.material-crates-60-68", "name": "Material Crates 60/68", "detail": "Keep going: crates feed your upgrades."},
-      {"id": "wolv.c.material-crates-68-68", "name": "Material Crates 68/68", "detail": "All 68 found."}
+      {"id": "wolv.c.material-crates-68-68", "name": "Material Crates 68/68", "detail": "All 68 found."},
+      {"id": "wolv.c.region-canada", "name": "All 15 crates from Canada", "detail": "15 of the 68 crates sit in this part of the game, per allthings.how.", "group": "By region"},
+      {"id": "wolv.c.region-madripoor", "name": "All 9 crates from your first Madripoor visit", "detail": "9 of the 68 crates sit in this part of the game, per allthings.how.", "group": "By region"},
+      {"id": "wolv.c.region-japan", "name": "All 29 crates from Japan", "detail": "29 of the 68 crates sit in this part of the game, per allthings.how.", "group": "By region"},
+      {"id": "wolv.c.region-return-madripoor", "name": "All 15 crates from the return to Madripoor", "detail": "15 of the 68 crates sit in this part of the game, per allthings.how.", "group": "By region"}
     ]},
     {"id": "whisky", "name": "Whisky Bottles", "icon": "star", "note": "20 bottles. Finding all of them unlocks a suit. The bottles' scent trails can be switched off in Senses settings (update 1.001.006).", "items": [
       {"id": "wolv.w.whisky-bottles-5-20", "name": "Whisky Bottles 5/20", "detail": "Each bottle also builds your Adaptation progress."},
@@ -81,7 +85,8 @@
       {"id": "wolv.g.completion-suit", "name": "Unlock the end-game suit", "detail": "Guides tie it to finishing the story or 100% completion."},
       {"id": "wolv.g.silver-9", "name": "Earn all 9 Silver trophies"},
       {"id": "wolv.g.gold-4", "name": "Earn all 4 Gold trophies"},
-      {"id": "wolv.g.every-trophy", "name": "Every trophy", "detail": "42 trophies, none missable. Difficulty doesn't matter."}
+      {"id": "wolv.g.every-trophy", "name": "Every trophy", "detail": "42 trophies, none missable. Difficulty doesn't matter."},
+      {"id": "wolv.g.chapter-select-cleanup", "name": "Use chapter select to sweep up missed collectibles", "detail": "Opens after your second Nightmare Door, from the bed in the Nightmare Cabin; progress carries over."}
     ]}
   ]
 }
