@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 8,
-  "updated": "Dec 1, 2026",
+  "version": 9,
+  "updated": "Dec 2, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Added crate goals for each region and a chapter-select cleanup goal.",
+  "news": "Added whisky bottle goals for each region.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -28,11 +28,17 @@
       {"id": "wolv.c.region-japan", "name": "All 29 crates from Japan", "detail": "29 of the 68 crates sit in this part of the game, per allthings.how.", "group": "By region"},
       {"id": "wolv.c.region-return-madripoor", "name": "All 15 crates from the return to Madripoor", "detail": "15 of the 68 crates sit in this part of the game, per allthings.how.", "group": "By region"}
     ]},
-    {"id": "whisky", "name": "Whisky Bottles", "icon": "star", "note": "20 bottles. Finding all of them unlocks a suit. The bottles' scent trails can be switched off in Senses settings (update 1.001.006).", "items": [
+    {"id": "whisky", "name": "Whisky Bottles", "icon": "star", "note": "20 bottles, none missable. All 20 unlock the Full Barrel trophy and a suit. Per allthings.how: 5 in Canada, 3 on the first Madripoor trip, 7 in Japan, 5 back in Madripoor. Scent trails can be switched off in Senses settings (update 1.001.006).", "items": [
       {"id": "wolv.w.whisky-bottles-5-20", "name": "Whisky Bottles 5/20", "detail": "Each bottle also builds your Adaptation progress."},
       {"id": "wolv.w.whisky-bottles-10-20", "name": "Whisky Bottles 10/20", "detail": "Each bottle also builds your Adaptation progress."},
       {"id": "wolv.w.whisky-bottles-15-20", "name": "Whisky Bottles 15/20", "detail": "Each bottle also builds your Adaptation progress."},
-      {"id": "wolv.w.whisky-bottles-20-20", "name": "Whisky Bottles 20/20", "detail": "All 20 found."}
+      {"id": "wolv.w.whisky-bottles-20-20", "name": "Whisky Bottles 20/20", "detail": "All 20 found: the Full Barrel trophy and the Midnight Suit."},
+      {"id": "wolv.w.canada-5", "name": "All 5 bottles in Canada", "detail": "", "group": "By region"},
+      {"id": "wolv.w.madripoor1-3", "name": "All 3 bottles on the first Madripoor trip", "detail": "", "group": "By region"},
+      {"id": "wolv.w.japan-7", "name": "All 7 bottles in Japan", "detail": "The biggest batch.", "group": "By region"},
+      {"id": "wolv.w.madripoor2-5", "name": "All 5 bottles back in Madripoor", "detail": "", "group": "By region"},
+      {"id": "wolv.w.replay-memory", "name": "Replay a whisky memory", "detail": "Each bottle unlocks a memory you can rewatch from the pause menu."},
+      {"id": "wolv.w.whisky-finder", "name": "Equip the Whisky Finder adaptation", "detail": "Unlocks later in the story and senses bottles through walls."}
     ]},
     {"id": "doors", "name": "Nightmare Doors", "icon": "trophy", "note": "14 Nightmare Doors, each one a trial: timed traversal, combat and score gauntlets. None missable; replay any of them later. Door roots can be toggled off too (update 1.001.006).", "items": [
       {"id": "wolv.n.nightmare-doors-2-14", "name": "Nightmare Doors 2/14", "detail": "Clear the trial behind each door."},

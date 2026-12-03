@@ -2,11 +2,11 @@
   "id": "gta6",
   "title": "GTA VI",
   "subtitle": "Leonida checklist",
-  "version": 13,
-  "updated": "Dec 1, 2026",
+  "version": 14,
+  "updated": "Dec 2, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.",
   "colors": ["#FF4FA3", "#FF9F43"],
-  "news": "Added shop goals: 19 Pay 'n' Sprays, 24 Ammu-Nations, 18 salons, 11 tattoo studios and 67 clothing stores.",
+  "news": "Added shoe store goals (17 stores, 4 brands).",
   "categories": [
     {"id": "explore", "name": "Explore Leonida", "icon": "map", "note": "The six regions Rockstar has shown, plus named spots in Vice City.", "items": [
       {"id": "gta6.r.vice-city", "name": "Reach Vice City", "detail": "The neon, beach-and-nightlife heart of Leonida.", "group": "Regions"},
@@ -157,7 +157,11 @@
       {"id": "gta6.h.tattoo-studios-10", "name": "Visit all 10 standard tattoo studios", "detail": "Each studio has its own designs. Per PowerPyx's map guides (Nov 20).", "group": "Style"},
       {"id": "gta6.h.tattoo-studios-11", "name": "Visit all 11 tattoo studios", "detail": "The 11th is the Ultimate Edition studio.", "group": "Style"},
       {"id": "gta6.h.clothing-types-5", "name": "Shop at all 5 types of clothing store", "detail": "Casual & street, sportswear, formal, souvenir & swimwear, and thrift.", "group": "Style"},
-      {"id": "gta6.h.clothing-67", "name": "Visit all 67 clothing stores", "detail": "Most are in Vice-Dale County. Per PowerPyx's map guides (Nov 20).", "group": "Style"},
+      {"id": "gta6.h.clothing-67", "name": "Visit all 67 clothing stores", "detail": "Most are in Vice-Dale County. 66 in the Standard Edition; Stock 305 is Ultimate Edition only. Per PowerPyx's map guides (Nov 20) and KeenGamer.", "group": "Style"},
+      {"id": "gta6.h.shoes-first", "name": "Buy a new pair of shoes", "detail": "Shoe stores are separate from clothing stores.", "group": "Style"},
+      {"id": "gta6.h.shoe-brands-4", "name": "Shop at all 4 shoe store brands", "detail": "Three chains plus one lone sandal shop down in the Keys (KeenGamer).", "group": "Style"},
+      {"id": "gta6.h.shoes-17", "name": "Visit all 17 shoe stores", "detail": "Per KeenGamer's store guide. No trophy or 100% link stated.", "group": "Style"},
+      {"id": "gta6.h.clothing-66", "name": "Visit all 66 Standard Edition clothing stores", "detail": "Every clothing store a Standard owner can reach.", "group": "Style"},
       {"id": "gta6.h.outfits-15", "name": "Fill all 15 saved outfit slots", "detail": "Save looks at your wardrobe; clothes can also ride in your car's trunk.", "group": "Style"}
     ]},
     {"id": "vehicles", "name": "Vehicle collection", "icon": "car", "note": "Garage goals from the official trophy list. Add your own favorite cars too.", "items": [
