@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 9,
-  "updated": "Dec 2, 2026",
+  "version": 10,
+  "updated": "Dec 3, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Added whisky bottle goals for each region.",
+  "news": "Added Nightmare Door goals for each region.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -40,14 +40,19 @@
       {"id": "wolv.w.replay-memory", "name": "Replay a whisky memory", "detail": "Each bottle unlocks a memory you can rewatch from the pause menu."},
       {"id": "wolv.w.whisky-finder", "name": "Equip the Whisky Finder adaptation", "detail": "Unlocks later in the story and senses bottles through walls."}
     ]},
-    {"id": "doors", "name": "Nightmare Doors", "icon": "trophy", "note": "14 Nightmare Doors, each one a trial: timed traversal, combat and score gauntlets. None missable; replay any of them later. Door roots can be toggled off too (update 1.001.006).", "items": [
+    {"id": "doors", "name": "Nightmare Doors", "icon": "trophy", "note": "14 Nightmare Doors, each one a trial: timed traversal, combat and score gauntlets. None missable; replay any of them later. Door roots can be toggled off too (update 1.001.006). Per allthings.how: 4 in Canada, 2 on the first Madripoor trip, 4 in Japan, 4 back in Madripoor. Find a door to bank it and return to improve your rank.", "items": [
+      {"id": "wolv.n.doors-canada", "name": "All 4 Nightmare Doors in Canada", "detail": "The first one can't be missed (allthings.how)."},
+      {"id": "wolv.n.doors-madripoor-1", "name": "Both Nightmare Doors on the first Madripoor trip"},
+      {"id": "wolv.n.doors-japan", "name": "All 4 Nightmare Doors in Japan"},
+      {"id": "wolv.n.doors-madripoor-2", "name": "All 4 Nightmare Doors on the return to Madripoor"},
       {"id": "wolv.n.nightmare-doors-2-14", "name": "Nightmare Doors 2/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-4-14", "name": "Nightmare Doors 4/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-6-14", "name": "Nightmare Doors 6/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-8-14", "name": "Nightmare Doors 8/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-10-14", "name": "Nightmare Doors 10/14", "detail": "Clear the trial behind each door."},
       {"id": "wolv.n.nightmare-doors-12-14", "name": "Nightmare Doors 12/14", "detail": "Clear the trial behind each door."},
-      {"id": "wolv.n.nightmare-doors-14-14", "name": "Nightmare Doors 14/14", "detail": "All 14 found."}
+      {"id": "wolv.n.nightmare-doors-14-14", "name": "Nightmare Doors 14/14", "detail": "All 14 found. Finding every door earns the Pathways of the Mind Silver trophy."},
+      {"id": "wolv.n.gauntlets-3", "name": "Clear all 3 gauntlet-style door trials", "detail": "One each on the first Madripoor trip, in Japan and back in Madripoor. Adamantium needs 40,000 points."}
     ]},
     {"id": "feats", "name": "Combat feats & extras", "icon": "star", "note": "Trophy goals in our own words. The mission ones can be replayed if you miss them.", "items": [
       {"id": "wolv.f.parry-500", "name": "Land 500 parries", "group": "Combat"},

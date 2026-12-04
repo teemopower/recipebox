@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 10,
-  "updated": "Dec 2, 2026",
+  "version": 11,
+  "updated": "Dec 3, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added Horde difficulty goals and a Hardcore campaign run.",
+  "news": "Added Re-Up goals and the 500-level prestige grind.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -81,9 +81,12 @@
       {"id": "geday.h.mods", "name": "Unlock every weapon mod", "detail": ""},
       {"id": "geday.h.raven", "name": "Take a close look under a Raven", "detail": "A secret one. Look around the dropship."},
       {"id": "geday.h.kills-50k", "name": "Kill 50,000 enemies", "detail": "Any difficulty. The longest grind."},
-      {"id": "geday.h.level-100", "name": "Reach player level 100 and Re-Up", "detail": "Re-Up is the prestige reset."},
+      {"id": "geday.h.level-100", "name": "Reach player level 100 and Re-Up", "detail": "Re-Up is the prestige reset. Only overall Player Level counts; Horde class levels don't (gamerblurb)."},
+      {"id": "geday.h.reup-2", "name": "Re-Up a second time", "detail": "Each Re-Up drops you back to Player Level 1 and pays out an exclusive reward."},
+      {"id": "geday.h.reup-3", "name": "Re-Up a third time"},
       {"id": "geday.h.class-30", "name": "Take one class to level 30", "detail": "Each class levels on its own from Horde Siege missions."},
-      {"id": "geday.h.final-reup", "name": "Re-Up for the last time", "detail": ""},
+      {"id": "geday.h.final-reup", "name": "Re-Up for the last time", "detail": "The 4th Re-Up is the cap. Its prize is Gears 2-style Wings shown next to your name in lobbies (gamerblurb)."},
+      {"id": "geday.h.levels-500", "name": "Hit level 100 again after your last Re-Up", "detail": "Five runs of 100 levels: 500 player levels in all."},
       {"id": "geday.h.classes", "name": "Max out Assault, Breacher, Marksman and Medic", "detail": "All 4 classes to their level cap (30 at launch)."}
     ]},
     {"id": "versus", "name": "Versus", "icon": "trophy", "note": "Four achievements need online PvP.", "items": [

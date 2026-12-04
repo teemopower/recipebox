@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 10,
-  "updated": "Dec 1, 2026",
+  "version": 11,
+  "updated": "Dec 3, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added relic goals for each area.",
+  "news": "Added weapon goals for four castle areas.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -56,7 +56,11 @@
       {"id": "cvbc.c.relics-notre-dame", "name": "All 5 relics in Notre-Dame", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
       {"id": "cvbc.c.relics-clock-tower", "name": "All 5 relics in the Clock Tower", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
       {"id": "cvbc.c.relics-library", "name": "All 4 relics in the Library", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
-      {"id": "cvbc.c.relics-hall-of-mirrors", "name": "All 4 relics in the Hall of Mirrors", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"}
+      {"id": "cvbc.c.relics-hall-of-mirrors", "name": "All 4 relics in the Hall of Mirrors", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
+      {"id": "cvbc.c.weapons-main-hall", "name": "All 3 weapons in the Main Hall", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
+      {"id": "cvbc.c.weapons-notre-dame", "name": "All 4 weapons in Notre-Dame", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
+      {"id": "cvbc.c.weapons-clock-tower", "name": "All 3 weapons in the Clock Tower", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
+      {"id": "cvbc.c.weapons-library", "name": "All 3 weapons in the Library", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."}
     ]},
     {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them.", "items": [
       {"id": "cvbc.x.xp-statues", "name": "Break all 147 XP statues", "group": "Exploration"},
