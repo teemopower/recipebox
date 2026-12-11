@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 11,
-  "updated": "Dec 3, 2026",
+  "version": 12,
+  "updated": "Dec 10, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added Re-Up goals and the 500-level prestige grind.",
+  "news": "Added Season 2 goals: Bulwark class, Terminate, Wingman and the two remade classic maps.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -58,7 +58,7 @@
       {"id": "geday.f.wretch", "name": "Get even with an Armored Wretch that stunned you", "detail": ""},
       {"id": "geday.f.struggle", "name": "Save a teammate stuck wrestling a Locust", "detail": "Needs a second player."}
     ]},
-    {"id": "horde", "name": "Horde Siege", "icon": "sports", "note": "The co-op wave mode holds about a third of the achievements. Grind goals add up across matches. Up to 12 players in three squads of four, on 3 launch maps, with 4 classes (30 levels each). Horde difficulties: Rookie, Infantry, Commander, Allfather (suggested class levels 1-9, 10-19, 20-30, 30).", "items": [
+    {"id": "horde", "name": "Horde Siege", "icon": "sports", "note": "The co-op wave mode holds about a third of the achievements. Grind goals add up across matches. Up to 12 players in three squads of four, on 3 launch maps, with 4 launch classes plus Bulwark from Season 2 (30 levels each). Horde difficulties: Rookie, Infantry, Commander, Allfather (suggested class levels 1-9, 10-19, 20-30, 30).", "items": [
       {"id": "geday.h.missions-50", "name": "Survive 50 Horde missions", "detail": "Infantry difficulty or higher."},
       {"id": "geday.h.maps-3", "name": "Play all 3 Horde Siege maps", "detail": "Three Kalona maps at launch; more are planned."},
       {"id": "geday.h.mission-types-3", "name": "Play every mission type: Blitz, Siege and Horde", "detail": ""},
@@ -87,13 +87,21 @@
       {"id": "geday.h.class-30", "name": "Take one class to level 30", "detail": "Each class levels on its own from Horde Siege missions."},
       {"id": "geday.h.final-reup", "name": "Re-Up for the last time", "detail": "The 4th Re-Up is the cap. Its prize is Gears 2-style Wings shown next to your name in lobbies (gamerblurb)."},
       {"id": "geday.h.levels-500", "name": "Hit level 100 again after your last Re-Up", "detail": "Five runs of 100 levels: 500 player levels in all."},
-      {"id": "geday.h.classes", "name": "Max out Assault, Breacher, Marksman and Medic", "detail": "All 4 classes to their level cap (30 at launch)."}
+      {"id": "geday.h.classes", "name": "Max out Assault, Breacher, Marksman and Medic", "detail": "All 4 classes to their level cap (30 at launch)."},
+      {"id": "geday.h.bulwark", "name": "Play a Horde mission as the Bulwark", "detail": "Season 2's defensive class (Dec 1). Its Ballistic Ward stops shots from the front but lets yours through; enemies can use it if they get behind it."},
+      {"id": "geday.h.bulwark-max", "name": "Take the Bulwark to its level cap", "detail": ""},
+      {"id": "geday.h.terminate", "name": "Clear a Terminate objective on Octus District", "detail": "Season 2 adds Octus District to Blitz and Siege: wipe out a patrol, then beat a tougher boss."}
     ]},
-    {"id": "versus", "name": "Versus", "icon": "trophy", "note": "Four achievements need online PvP.", "items": [
+    {"id": "versus", "name": "Versus", "icon": "trophy", "note": "Four achievements need online PvP. Season 2 (Dec 1, 2026) added Wingman, two remade classic maps and Warpath in Social Quickplay.", "items": [
       {"id": "geday.v.demolition", "name": "Let a planted Demolition bomb go off", "detail": ""},
       {"id": "geday.v.conquest", "name": "Win a Conquest match without the other team scoring", "detail": ""},
       {"id": "geday.v.battleship", "name": "Cause a workplace accident on the Battleship map", "detail": "A secret one. Look for an environmental hazard."},
-      {"id": "geday.v.kills-25k", "name": "Rack up 25,000 Versus kills", "detail": ""}
+      {"id": "geday.v.kills-25k", "name": "Rack up 25,000 Versus kills", "detail": ""},
+      {"id": "geday.v.wingman", "name": "Play a Wingman match", "detail": "Permanent mode since Season 2: four teams of two, one life per round."},
+      {"id": "geday.v.wingman-win", "name": "Win a Wingman match", "detail": "Reach 30 kills as a team, then take one more round."},
+      {"id": "geday.v.raven-down", "name": "Play the remade Raven Down map", "detail": "Season 2. More open buildings and a King Raven you can use."},
+      {"id": "geday.v.war-machine", "name": "Play the remade War Machine map", "detail": "Season 2. A new tunnel under the turret gives another flank."},
+      {"id": "geday.v.warpath", "name": "Play a Warpath match", "detail": "In Social Quickplay since Season 2."}
     ]},
     {"id": "goals", "name": "Big goals", "icon": "trophy", "note": "55 achievements worth 1,000 Gamerscore (per guides). None reported missable.", "items": [
       {"id": "geday.g.finish-the-campaign-in-co-op", "name": "Finish the campaign in co-op", "detail": ""},

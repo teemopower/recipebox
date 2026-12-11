@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 11,
-  "updated": "Dec 2, 2026",
+  "version": 12,
+  "updated": "Dec 10, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added a full-tapestry goal for Threads of Time.",
+  "news": "Added Dungeon Map & Compass and mini-dungeon gear goals; Big Poe and Biggoron details fixed.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -20,7 +20,9 @@
       {"id": "oot.d.ganon-s-castle", "name": "Ganon's Castle", "detail": "The final stronghold. Defeat Ganon to finish the story.", "group": "Adult Link"},
       {"id": "oot.d.bottom-of-the-well", "name": "Bottom of the Well", "detail": "The haunted well in Kakariko Village.", "group": "Mini dungeons"},
       {"id": "oot.d.ice-cavern", "name": "Ice Cavern", "detail": "The frozen cave above Zora's Fountain.", "group": "Mini dungeons"},
-      {"id": "oot.d.gerudo-proving-grounds", "name": "Gerudo Proving Grounds", "detail": "The Gerudo training course, renamed in the remake (30 Rupees a try).", "group": "Mini dungeons"}
+      {"id": "oot.d.gerudo-proving-grounds", "name": "Gerudo Proving Grounds", "detail": "The Gerudo training course, renamed in the remake (30 Rupees a try).", "group": "Mini dungeons"},
+      {"id": "oot.d.maps-compasses", "name": "Pick up every Dungeon Map and Compass", "detail": "Grab them, and the boss Heart Container, before you step into the exit warp.", "group": "Extras"},
+      {"id": "oot.d.mini-dungeon-gear", "name": "Get the gear from both mini dungeons", "detail": "Ice Cavern and Bottom of the Well give no medallion, but a full file needs the Iron Boots and Lens of Truth from them.", "group": "Extras"}
     ]},
     {"id": "songs", "name": "Ocarina songs", "icon": "star", "note": "Every melody Link can learn. On Switch 2 you can even hum them into the microphone.", "items": [
       {"id": "oot.s.zelda-s-lullaby", "name": "Zelda's Lullaby", "detail": "Taught at Hyrule Castle.", "group": "Melodies"},
@@ -81,7 +83,7 @@
       {"id": "oot.q.mask-of-truth", "name": "Finish the Happy Mask Shop chain", "detail": "Ends with the Mask of Truth.", "group": "Side quests"},
       {"id": "oot.q.masks-8", "name": "Borrow all 8 masks", "detail": "From the Happy Mask Shop chain.", "group": "Side quests"},
       {"id": "oot.q.great-fairies-6", "name": "Visit all 6 Great Fairy fountains", "detail": "In the remake each asks for a Rupee offering, 1,175 in total per early guides.", "group": "Side quests"},
-      {"id": "oot.q.big-poes-10", "name": "Find all 10 Big Poes", "detail": "Sell 5 for a bottle; all 10 pay out a big Rupee bonus.", "group": "Side quests"},
+      {"id": "oot.q.big-poes-10", "name": "Find all 10 Big Poes", "detail": "Sell 5 for a bottle; all 10 pay out a Gold Rupee worth 200 (two guides now agree).", "group": "Side quests"},
       {"id": "oot.q.magic-beans-10", "name": "Plant all 10 magic beans", "group": "Side quests"},
       {"id": "oot.q.beans-buy-10", "name": "Buy all 10 magic beans", "detail": "Child only. The price climbs 10 Rupees each time: 550 Rupees for the full set.", "group": "Side quests"},
       {"id": "oot.q.beanstalk-rides", "name": "Ride every grown beanstalk as an adult", "detail": "Plant as a child, ride as an adult. The rides lead to Heart Pieces, Gold Skulltulas and Rupees.", "group": "Side quests"},
@@ -137,7 +139,7 @@
     {"id": "gear", "name": "Gear & upgrades", "icon": "trophy", "note": "Swords, shields, tunics, boots and every upgrade, including all five bottles.", "items": [
       {"id": "oot.u.kokiri-sword", "name": "Kokiri Sword", "detail": "", "group": "Swords"},
       {"id": "oot.u.master-sword", "name": "Master Sword", "detail": "", "group": "Swords"},
-      {"id": "oot.u.biggoron-s-sword", "name": "Biggoron's Sword", "detail": "End of the adult trading quest.", "group": "Swords"},
+      {"id": "oot.u.biggoron-s-sword", "name": "Biggoron's Sword", "detail": "End of the adult trading quest. Buying the Giant's Knife in the shop doesn't count: finish the trade.", "group": "Swords"},
       {"id": "oot.u.deku-shield", "name": "Deku Shield", "detail": "", "group": "Shields"},
       {"id": "oot.u.hylian-shield", "name": "Hylian Shield", "detail": "", "group": "Shields"},
       {"id": "oot.u.mirror-shield", "name": "Mirror Shield", "detail": "", "group": "Shields"},

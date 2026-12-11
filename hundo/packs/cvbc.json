@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 11,
-  "updated": "Dec 3, 2026",
+  "version": 12,
+  "updated": "Dec 10, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added weapon goals for four castle areas.",
+  "news": "Added challenge rooms, puzzles, lore entries and keepsakes from the full map.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -62,7 +62,7 @@
       {"id": "cvbc.c.weapons-clock-tower", "name": "All 3 weapons in the Clock Tower", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
       {"id": "cvbc.c.weapons-library", "name": "All 3 weapons in the Library", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."}
     ]},
-    {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them.", "items": [
+    {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them. Gamerguides' full map also marks 80 challenge rooms, 18 puzzles, 17 lore entries and 5 keepsakes (its counts differ a little from ours: 145 XP statues, 23 Brave fragments, 13 ATK books, 38 tarot clues, 27 weapons).", "items": [
       {"id": "cvbc.x.xp-statues", "name": "Break all 147 XP statues", "group": "Exploration"},
       {"id": "cvbc.x.doors-70", "name": "Open all 70 background doors", "group": "Exploration"},
       {"id": "cvbc.x.rooms", "name": "Reveal every map room", "detail": "More than 1,300 rooms.", "group": "Exploration"},
@@ -90,6 +90,10 @@
       {"id": "cvbc.x.secret-arena", "name": "Find the secret arena", "detail": "Holds a Legendary fist weapon.", "group": "Secrets"},
       {"id": "cvbc.x.optional-knight", "name": "Beat the optional boss who guards a legendary sword", "detail": "", "group": "Secrets"},
       {"id": "cvbc.x.revisit", "name": "Go back for the chests you couldn't reach", "detail": "Several areas hide weapon chests that need later moves such as Double Jump. Grab any boss-room drop before leaving.", "group": "Secrets"},
+      {"id": "cvbc.x.challenge-rooms-80", "name": "Clear all 80 challenge rooms", "detail": "Per the gamerguides map count.", "group": "Exploration"},
+      {"id": "cvbc.x.puzzles-18", "name": "Solve all 18 puzzles", "detail": "Per the gamerguides map count.", "group": "Exploration"},
+      {"id": "cvbc.x.lore-17", "name": "Read all 17 lore entries", "detail": "Per the gamerguides map count.", "group": "Exploration"},
+      {"id": "cvbc.x.keepsakes-5", "name": "Find all 5 keepsakes", "detail": "Per the gamerguides map count.", "group": "Exploration"},
       {"id": "cvbc.x.candles-666", "name": "Destroy 666 candles", "detail": "1,538 in the whole castle.", "group": "Trophy goals"},
       {"id": "cvbc.x.distance", "name": "Travel 19.86 km in total", "group": "Trophy goals"},
       {"id": "cvbc.x.holy-cross", "name": "Finish a regular enemy with Holy Cross while holding a whip", "group": "Trophy goals"},
