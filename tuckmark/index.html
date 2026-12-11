@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tuckmark · private bookmarks with a decoy passphrase</title>
-<meta name="description" content="An encrypted bookmark vault for Edge and Chrome. One passphrase opens your links; a decoy passphrase opens a harmless list. No account, nothing uploaded.">
+<meta name="description" content="Password protected private bookmarks for Chrome and Edge. An encrypted vault with a decoy passphrase, panic lock and private windows. No account, nothing uploaded.">
+<link rel="canonical" href="https://teemopower.github.io/recipebox/tuckmark/">
 <link rel="icon" href="icon.png">
 <style>
   :root { --ink:#1e2430; --ink2:#262d3b; --paper:#fafaf7; --amber:#e0a33a; --muted:#aab1c0; --line:#353d4d; }
@@ -48,14 +49,14 @@
 <body>
 <header><div class="wrap">
   <nav><img src="icon.png" alt=""><b>Tuckmark</b><span class="sp"></span>
-    <a class="small" href="#how">How it works</a><a class="small" href="#help">Help</a><a class="small" href="privacy.html">Privacy</a></nav>
+    <a class="small" href="#how">How it works</a><a class="small" href="#guides">Guides</a><a class="small" href="#help">Help</a><a class="small" href="privacy.html">Privacy</a></nav>
   <div class="hero">
     <div>
       <h1>Private bookmarks with a <span>decoy passphrase</span>.</h1>
-      <p>Tuckmark keeps the links you'd rather keep to yourself in an encrypted vault in Microsoft Edge. If someone makes you open it, a second passphrase shows a harmless list instead.</p>
-      <a class="btn solid" href="https://microsoftedge.microsoft.com/addons/search/tuckmark">Get it for Edge</a>
-      <a class="btn line" href="#how">See how it works</a>
-      <p class="note">Free for up to 20 links per list. No account. Your links never leave your device.</p>
+      <p>Tuckmark keeps the links you'd rather keep to yourself in an encrypted vault in Chrome or Microsoft Edge. If someone makes you open it, a second passphrase shows a harmless list instead.</p>
+      <a class="btn solid" href="https://chromewebstore.google.com/detail/tuckmark-private-bookmark/plcohkndiaodgldckgljfoeonphdnkgf">Add to Chrome</a>
+      <a class="btn line" href="https://microsoftedge.microsoft.com/addons/search/tuckmark">Get it for Edge</a>
+      <p class="note">Free for up to 25 links on Chrome (20 per list on Edge). No account. Your links never leave your device.</p>
     </div>
     <img class="shot" src="shot-private.png" alt="Tuckmark showing a list of private links">
   </div>
@@ -92,17 +93,26 @@
   <section id="pricing">
     <h2>Pricing</h2>
     <div class="price">
-      <div class="tile"><h3>Free</h3><b class="n">$0</b><ul><li>Up to 20 links in each list</li><li>Decoy passphrase, panic lock, break-in alert, auto-lock</li><li>Encrypted backups</li></ul></div>
+      <div class="tile"><h3>Free</h3><b class="n">$0</b><ul><li>Up to 25 links on Chrome, 20 per list on Edge</li><li>Decoy passphrase, panic lock, break-in alert, auto-lock</li><li>Encrypted backups</li></ul></div>
       <div class="tile pro"><h3>Tuckmark Pro</h3><b class="n">$4.99 <span class="note">once</span></b><ul><li>Unlimited links</li><li>Tags and notes</li><li>Import a browser bookmarks file</li><li>Readable export</li></ul>
         <p class="note">Buy inside Tuckmark (Settings, Tuckmark Pro). You get a licence key by email; it works on up to 3 browsers. Checking the key sends only the key to our payment provider, Polar, never your links.</p></div>
     </div>
+  </section>
+
+  <section id="guides">
+    <h2>Guides</h2>
+    <ul>
+      <li><a href="password-protect-bookmarks-chrome/">How to password protect bookmarks in Chrome</a></li>
+      <li><a href="hide-bookmarks-chrome/">How to hide bookmarks in Chrome (including from the address bar)</a></li>
+      <li><a href="private-bookmarks-incognito/">Incognito bookmarks: how to save bookmarks privately</a></li>
+    </ul>
   </section>
 
   <section id="help">
     <h2>Help</h2>
     <h3>Shortcuts</h3>
     <ul>
-      <li><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> opens Tuckmark</li>
+      <li><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd> (Chrome) or <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (Edge) opens Tuckmark</li>
       <li><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> saves the page you're on</li>
       <li><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> locks Tuckmark and closes tabs opened from it</li>
       <li>On the Settings page, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> sets up a decoy passphrase</li>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Password Protect Bookmarks in Chrome (2026 Guide)</title>
+<meta name="description" content="Chrome has no built-in way to lock bookmarks with a password. Here's what actually works in 2026: a password-protected bookmark vault, step by step, plus what to watch out for.">
+<link rel="canonical" href="https://teemopower.github.io/recipebox/tuckmark/password-protect-bookmarks-chrome/">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../guide.css">
+<meta property="og:title" content="How to Password Protect Bookmarks in Chrome">
+<meta property="og:description" content="Chrome can't lock bookmarks on its own. Here's how to keep private bookmarks behind a password.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "How to password protect bookmarks in Chrome",
+      "description": "Keep private bookmarks in an encrypted vault that opens only with your passphrase.",
+      "step": [
+        {"@type": "HowToStep", "name": "Install a bookmark vault extension", "text": "Add Tuckmark from the Chrome Web Store."},
+        {"@type": "HowToStep", "name": "Create a passphrase", "text": "Choose a passphrase only you know. There is no recovery, so write it down somewhere safe."},
+        {"@type": "HowToStep", "name": "Move your private bookmarks in", "text": "Open each page and press Alt+Shift+S, or right-click and choose Tuck this page. Then delete it from Chrome's normal bookmarks."},
+        {"@type": "HowToStep", "name": "Lock it", "text": "Tuckmark locks when you close it, after the idle time you choose, or instantly with Alt+Shift+L."}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Can Chrome password protect bookmarks by itself?", "acceptedAnswer": {"@type": "Answer", "text": "No. Chrome bookmarks are visible to anyone who can use your browser profile, and they show up in address bar suggestions and in sync. To lock bookmarks behind a password you need an extension that stores them separately and encrypts them."}},
+        {"@type": "Question", "name": "Can I lock a Chrome profile with a password instead?", "acceptedAnswer": {"@type": "Answer", "text": "Chrome no longer has a built-in profile lock for personal profiles. A separate profile hides bookmarks from a quick glance, but anyone at your computer can switch to it."}},
+        {"@type": "Question", "name": "What happens if I forget the password?", "acceptedAnswer": {"@type": "Answer", "text": "With a properly encrypted vault, nobody can open it without the passphrase, including the developer. Keep an encrypted backup and write your passphrase down somewhere safe."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <nav><img src="../icon.png" alt=""><a class="home" href="../">Tuckmark</a><span class="sp"></span>
+    <a class="small" href="../hide-bookmarks-chrome/">Hide bookmarks</a><a class="small" href="../private-bookmarks-incognito/">Incognito bookmarks</a></nav>
+</div></header>
+
+<main class="wrap">
+  <h1>How to password protect bookmarks in Chrome</h1>
+  <p class="lede">Chrome doesn't have a lock for bookmarks. Anyone who sits down at your browser can open them, search them and see them pop up in the address bar. Here's what actually works.</p>
+  <p class="meta">Updated December 2026 · 5 minute read</p>
+
+  <div class="box">
+    <p><b>Short answer:</b> Chrome can't password protect bookmarks on its own. Move the bookmarks you want to keep private into an encrypted bookmark vault extension, then delete them from Chrome's normal bookmarks. They'll open only with your passphrase.</p>
+  </div>
+
+  <h2>Why Chrome's own bookmarks aren't private</h2>
+  <p>Every bookmark you save in Chrome is stored in your browser profile in plain form. That means:</p>
+  <ul>
+    <li><b>Anyone using your computer can see them</b> in the bookmarks bar, the bookmarks manager (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>) and the side panel.</li>
+    <li><b>They show up as suggestions</b> when someone types in the address bar, even if you tucked them deep inside a folder.</li>
+    <li><b>They sync</b> to every device signed in to your Google account, including a shared family laptop or tablet.</li>
+    <li><b>Bookmarks saved in Incognito stay too.</b> A bookmark you add in an Incognito window lands in your normal bookmarks.</li>
+  </ul>
+  <p>Hiding the bookmarks bar or renaming a folder only keeps them out of sight at a glance. To actually lock them, they need to live somewhere else, encrypted.</p>
+
+  <h2>What about a separate Chrome profile?</h2>
+  <p>A second profile keeps bookmarks out of your main window, but it isn't locked. Anyone at your computer can click your profile picture and switch to it. It's fine for separating work and personal stuff, not for keeping something private.</p>
+
+  <h2>Step by step: lock bookmarks with Tuckmark</h2>
+  <p>Tuckmark is a private bookmark vault for Chrome. Links are encrypted on your computer with your passphrase and kept out of Chrome's bookmarks, history and sync. No account, nothing uploaded.</p>
+  <ol>
+    <li><b>Add Tuckmark</b> from the <a href="https://chromewebstore.google.com/detail/tuckmark-private-bookmark/plcohkndiaodgldckgljfoeonphdnkgf">Chrome Web Store</a>. Its page opens right after install.</li>
+    <li><b>Create your passphrase.</b> Tuckmark suggests a few random words, which are easy to remember and hard to guess. Write it down somewhere safe: there's no recovery.</li>
+    <li><b>Tuck your private pages.</b> Open a page and press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>, or right-click and choose <i>Tuck this page</i>. To tuck a link without opening it, right-click it and choose <i>Tuck this link</i>.</li>
+    <li><b>Delete the originals</b> from Chrome's bookmarks (and, if you like, from your history), so they stop showing up in the address bar.</li>
+    <li><b>Lock it.</b> Tuckmark locks when you close it, after the idle time you choose, when your screen locks, or instantly with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>.</li>
+  </ol>
+  <p class="note">Have a whole folder of bookmarks to move? Tuckmark Pro can import a Chrome bookmarks folder in one go.</p>
+
+  <h2>Opening them without leaving a trail</h2>
+  <p>Locking the list is half the job. Opening a link normally still adds it to your history. In Tuckmark you can:</p>
+  <ul>
+    <li>Open links in a <b>private (Incognito) window</b>, which leaves no history.</li>
+    <li>Turn on <b>No trace in history</b>, which removes the links you open from Tuckmark from Chrome's history.</li>
+  </ul>
+  <p class="note">For private windows to close with the panic lock, turn on "Allow in Incognito": go to <kbd>chrome://extensions</kbd>, find Tuckmark, choose Details and switch it on.</p>
+
+  <h2>If someone makes you open it</h2>
+  <p>A password only helps until someone stands behind you and says "open it." Tuckmark lets you set a <b>decoy passphrase</b> that opens a second, ordinary-looking list (news, recipes, shopping). Both lists look the same and the vault takes the same space either way, so nothing shows that a second list exists.</p>
+
+  <h2>What to look for in any bookmark locker</h2>
+  <table>
+    <tr><th>Check</th><th>Why it matters</th></tr>
+    <tr><td>Real encryption</td><td>Some tools only hide the list behind a password screen while storing links in plain text. Look for named encryption (Tuckmark uses Argon2id and AES-256-GCM).</td></tr>
+    <tr><td>No account or server</td><td>If your private links are uploaded, you're trusting someone else's server with them.</td></tr>
+    <tr><td>Locks by itself</td><td>You'll forget to lock it. Auto-lock on idle and on screen lock covers you.</td></tr>
+    <tr><td>Backups</td><td>Encrypted vaults can't be recovered without the passphrase. An encrypted backup file protects you from a reinstall or a new computer.</td></tr>
+  </table>
+
+  <h2>Honest limits</h2>
+  <ul>
+    <li>Your network, school or employer may still see which sites you visit.</li>
+    <li>No extension can protect against someone watching your screen, malware or a forensic examination.</li>
+    <li>If Chrome saves your Tuckmark passphrase in its password manager, anyone who can open that can open your vault.</li>
+  </ul>
+
+  <div class="cta">
+    <h3>Try Tuckmark free</h3>
+    <p>Free for up to 25 links, with the decoy passphrase, panic lock and auto-lock included. Pro is $4.99 once: no subscription.</p>
+    <a class="btn solid" href="https://chromewebstore.google.com/detail/tuckmark-private-bookmark/plcohkndiaodgldckgljfoeonphdnkgf">Add to Chrome</a>
+    <a class="btn line" href="https://microsoftedge.microsoft.com/addons/search/tuckmark">Get it for Edge</a>
+  </div>
+
+  <h2>More guides</h2>
+  <p class="more">
+    <a href="../hide-bookmarks-chrome/">How to hide bookmarks in Chrome (including from the address bar)</a>
+    <a href="../private-bookmarks-incognito/">Can you save bookmarks in Incognito without them showing up?</a>
+  </p>
+</main>
+<footer><div class="wrap">Tuckmark by Adaptation Apps · <a href="../">Home</a> · <a href="../privacy.html">Privacy policy</a></div></footer>
+</body>
+</html>
