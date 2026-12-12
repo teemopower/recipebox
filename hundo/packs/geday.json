@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 12,
-  "updated": "Dec 10, 2026",
+  "version": 13,
+  "updated": "Dec 11, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added Season 2 goals: Bulwark class, Terminate, Wingman and the two remade classic maps.",
+  "news": "Added Guardian mode goals and a curb stomp feat.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -56,9 +56,10 @@
       {"id": "geday.f.bilefrog", "name": "Make a Bilefrog blow up", "detail": ""},
       {"id": "geday.f.grubs", "name": "Hit two Grubs with one Gut-Puncher shot", "detail": ""},
       {"id": "geday.f.wretch", "name": "Get even with an Armored Wretch that stunned you", "detail": ""},
-      {"id": "geday.f.struggle", "name": "Save a teammate stuck wrestling a Locust", "detail": "Needs a second player."}
+      {"id": "geday.f.struggle", "name": "Save a teammate stuck wrestling a Locust", "detail": "Needs a second player."},
+      {"id": "geday.f.curb-stomp", "name": "Curb stomp a downed enemy", "detail": "The classic execution. The 20th anniversary challenges asked for 20."}
     ]},
-    {"id": "horde", "name": "Horde Siege", "icon": "sports", "note": "The co-op wave mode holds about a third of the achievements. Grind goals add up across matches. Up to 12 players in three squads of four, on 3 launch maps, with 4 launch classes plus Bulwark from Season 2 (30 levels each). Horde difficulties: Rookie, Infantry, Commander, Allfather (suggested class levels 1-9, 10-19, 20-30, 30).", "items": [
+    {"id": "horde", "name": "Horde Siege", "icon": "sports", "note": "The co-op wave mode holds about a third of the achievements. Grind goals add up across matches. Up to 12 players in three squads of four, on 3 launch maps, with 4 launch classes plus Bulwark from Season 2 (30 levels each). Horde difficulties: Rookie, Infantry, Commander, Allfather (suggested class levels 1-9, 10-19, 20-30, 30). The Nov 2026 anniversary added For the Queen, a limited-time Siege mission with the Supply Cache turned off.", "items": [
       {"id": "geday.h.missions-50", "name": "Survive 50 Horde missions", "detail": "Infantry difficulty or higher."},
       {"id": "geday.h.maps-3", "name": "Play all 3 Horde Siege maps", "detail": "Three Kalona maps at launch; more are planned."},
       {"id": "geday.h.mission-types-3", "name": "Play every mission type: Blitz, Siege and Horde", "detail": ""},
@@ -101,7 +102,9 @@
       {"id": "geday.v.wingman-win", "name": "Win a Wingman match", "detail": "Reach 30 kills as a team, then take one more round."},
       {"id": "geday.v.raven-down", "name": "Play the remade Raven Down map", "detail": "Season 2. More open buildings and a King Raven you can use."},
       {"id": "geday.v.war-machine", "name": "Play the remade War Machine map", "detail": "Season 2. A new tunnel under the turret gives another flank."},
-      {"id": "geday.v.warpath", "name": "Play a Warpath match", "detail": "In Social Quickplay since Season 2."}
+      {"id": "geday.v.warpath", "name": "Play a Warpath match", "detail": "In Social Quickplay since Season 2."},
+      {"id": "geday.v.guardian", "name": "Play a Guardian match", "detail": "Back in Versus since the Nov 2 anniversary update. Each team has a leader; once yours falls, your team stops respawning."},
+      {"id": "geday.v.guardian-win", "name": "Win a Guardian match", "detail": "If the clock runs low, both leaders are revealed."}
     ]},
     {"id": "goals", "name": "Big goals", "icon": "trophy", "note": "55 achievements worth 1,000 Gamerscore (per guides). None reported missable.", "items": [
       {"id": "geday.g.finish-the-campaign-in-co-op", "name": "Finish the campaign in co-op", "detail": ""},
