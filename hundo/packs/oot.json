@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 13,
-  "updated": "Dec 11, 2026",
+  "version": 14,
+  "updated": "Dec 12, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added two new remake mask goals and fixed the 40-token reward.",
+  "news": "Added full quest-log goals and the obstacle course time and reward.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -100,7 +100,7 @@
       {"id": "oot.q.treasure-chest", "name": "Beat the Treasure Chest Game", "group": "Mini games"},
       {"id": "oot.q.frogs", "name": "Play the frogs every song", "group": "Mini games"},
       {"id": "oot.q.cucco", "name": "Win the Cucco guessing game", "group": "Mini games"},
-      {"id": "oot.q.obstacle", "name": "Beat Malon's obstacle course", "group": "Mini games"},
+      {"id": "oot.q.obstacle", "name": "Beat Malon's obstacle course", "group": "Mini games", "detail": "Finish in under 40 seconds as an adult on Epona; the reward is a cow for Link's house. A bug that could stall this quest was fixed in version 1.1.2."},
       {"id": "oot.q.marathon", "name": "Race the running man", "group": "Mini games"},
       {"id": "oot.q.potion-bug", "name": "Help the Castle Town potion seller with his bug problem", "detail": "New in the remake. Rewards a bottle and a refill.", "group": "Side quests"},
       {"id": "oot.q.cuccos-7", "name": "Round up all 7 Kakariko Cuccos", "detail": "As young Link. Talk to their owner once all seven are penned to get an empty bottle.", "group": "Side quests"},
@@ -116,7 +116,9 @@
       {"id": "oot.q.valley-chest", "name": "Open the locked chest by the Gerudo Valley road", "detail": "Check it as an adult first, then come back as a child.", "group": "Side quests"},
       {"id": "oot.q.threads-of-time", "name": "Open the Threads of Time tapestry", "detail": "The remake's progress tapestry, unlocked early in the adventure. Main goals and side activities fill it in.", "group": "Side quests"},
       {"id": "oot.q.threads-rumor", "name": "Fill in a tapestry piece by following a rumor", "detail": "Townsfolk rumors point to secrets that add pieces. Some pieces are missable if you skip side content.", "group": "Side quests"},
-      {"id": "oot.q.threads-full", "name": "Fill in the whole Threads of Time tapestry", "detail": "Main goals and side activities fill it. It doesn't track Heart Pieces, Gold Skulltulas, Big Poes or bottles, so check those separately.", "group": "Side quests"}
+      {"id": "oot.q.threads-full", "name": "Fill in the whole Threads of Time tapestry", "detail": "Main goals and side activities fill it. It doesn't track Heart Pieces, Gold Skulltulas, Big Poes or bottles, so check those separately.", "group": "Side quests"},
+      {"id": "oot.q.log-side-7", "name": "Finish all 7 side quests in the quest log", "detail": "The remake's quest log tracks 20 quests: 13 main and 7 side. The side ones pay out songs, magic, Epona and the best sword.", "group": "Side quests"},
+      {"id": "oot.q.log-all-20", "name": "Clear the whole quest log (20/20)", "detail": "All 13 main quests plus all 7 side quests, per gamertagmythras' quest list.", "group": "Side quests"}
     ]},
     {"id": "items", "name": "Items", "icon": "sports", "note": "Every item for your item screen.", "items": [
       {"id": "oot.i.fairy-ocarina", "name": "Fairy Ocarina", "detail": "Saria's gift as you leave the forest.", "group": "Ocarinas"},

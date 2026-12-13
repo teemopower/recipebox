@@ -2,11 +2,11 @@
   "id": "gta6",
   "title": "GTA VI",
   "subtitle": "Leonida checklist",
-  "version": 17,
-  "updated": "Dec 11, 2026",
+  "version": 18,
+  "updated": "Dec 12, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.",
   "colors": ["#FF4FA3", "#FF9F43"],
-  "news": "Added a hidden trophy goal and clarified the Ten Pin trophy.",
+  "news": "Added a tip to install the Dec 8 patch, which fixes three progress-blocking missions.",
   "categories": [
     {"id": "explore", "name": "Explore Leonida", "icon": "map", "note": "The six regions Rockstar has shown, plus named spots in Vice City.", "items": [
       {"id": "gta6.r.vice-city", "name": "Reach Vice City", "detail": "The neon, beach-and-nightlife heart of Leonida.", "group": "Regions"},
@@ -57,7 +57,8 @@
       {"id": "gta6.s.rider-line", "name": "Finish a second five-job side quest line", "detail": "Another hidden side-character trophy.", "group": "Side stories"},
       {"id": "gta6.s.treasure-line", "name": "Finish the treasure-recovery side quest line", "detail": "Tied to the shipwreck hunt. Hidden trophy.", "group": "Side stories"},
       {"id": "gta6.s.labs-line", "name": "Finish the lab-busting side quest line", "detail": "Its last job earns a hidden trophy.", "group": "Side stories"},
-      {"id": "gta6.s.moses-deliveries", "name": "Finish the car delivery jobs for Moses", "detail": "6 cars, delivered in a set order. These count as optional tasks toward 100%.", "group": "Side stories"}
+      {"id": "gta6.s.moses-deliveries", "name": "Finish the car delivery jobs for Moses", "detail": "6 cars, delivered in a set order. These count as optional tasks toward 100%.", "group": "Side stories"},
+      {"id": "gta6.s.update-1003001", "name": "Install title update 1.003.001 before a 100% run", "detail": "The Dec 8, 2026 patch fixed three missions that could crash or block progress and improved autosaves. It adds no new content.", "group": "Before you start"}
     ]},
     {"id": "collectibles", "name": "Collectibles", "icon": "star", "note": "Totals from launch-week guides: 18 card sets (480 cards), 397 stunts, 80 challenges, 125 flamingos, 33 underwater finds, 34 reads, 111 meteorite chunks. Where 100% needs fewer than all, both goals are listed. Counts get corrected if guides change them.", "items": [
       {"id": "gta6.c.cards-1", "name": "Complete a Collectible Card set", "group": "Cards"},

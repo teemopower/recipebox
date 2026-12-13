@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 12,
-  "updated": "Dec 10, 2026",
+  "version": 13,
+  "updated": "Dec 12, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added challenge rooms, puzzles, lore entries and keepsakes from the full map.",
+  "news": "Added XP statue goals for every area, a heart-fragment gate and the 100% trophy name.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -41,6 +41,7 @@
       {"id": "cvbc.c.all-stat-upgrades", "name": "All stat upgrades", "detail": "48 heart fragments and 28 stat books in all.", "group": "Upgrades"},
       {"id": "cvbc.c.brave-24", "name": "All 24 Brave heart fragments", "detail": "Every 4 raise max HP.", "group": "Upgrades"},
       {"id": "cvbc.c.wise-24", "name": "All 24 Wise heart fragments", "detail": "Every 4 raise max MP.", "group": "Upgrades"},
+      {"id": "cvbc.c.judge-scale", "name": "Tip The Judge's scale with 12+ heart fragments", "detail": "A gated spot opens once you carry at least 12 Brave and Wise heart fragments combined, per early guides.", "group": "Upgrades"},
       {"id": "cvbc.c.atk-14", "name": "All 14 ATK UP books", "group": "Upgrades"},
       {"id": "cvbc.c.def-14", "name": "All 14 DEF UP books", "group": "Upgrades"},
       {"id": "cvbc.c.every-mirror-of-life", "name": "All 34 Mirrors of Life", "detail": "Activating them all earns a trophy.", "group": "Upgrades"},
@@ -64,6 +65,14 @@
     ]},
     {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them. Gamerguides' full map also marks 80 challenge rooms, 18 puzzles, 17 lore entries and 5 keepsakes (its counts differ a little from ours: 145 XP statues, 23 Brave fragments, 13 ATK books, 38 tarot clues, 27 weapons).", "items": [
       {"id": "cvbc.x.xp-statues", "name": "Break all 147 XP statues", "group": "Exploration"},
+      {"id": "cvbc.x.xp-statues-paris", "name": "Break all 28 XP statues on the Streets of Paris", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
+      {"id": "cvbc.x.xp-statues-cemetery", "name": "Break all 15 XP statues in Holy Innocents' Cemetery", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
+      {"id": "cvbc.x.xp-statues-catacombs", "name": "Break all 20 XP statues in the Catacombs of Paris", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
+      {"id": "cvbc.x.xp-statues-main-hall", "name": "Break all 21 XP statues in the Main Hall", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
+      {"id": "cvbc.x.xp-statues-notre-dame", "name": "Break all 19 XP statues in Notre-Dame", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
+      {"id": "cvbc.x.xp-statues-clock-tower", "name": "Break all 14 XP statues in the Clock Tower", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
+      {"id": "cvbc.x.xp-statues-library", "name": "Break all 9 XP statues in the Library", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
+      {"id": "cvbc.x.xp-statues-hall-of-mirrors", "name": "Break all 21 XP statues in the Hall of Mirrors", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
       {"id": "cvbc.x.doors-70", "name": "Open all 70 background doors", "group": "Exploration"},
       {"id": "cvbc.x.rooms", "name": "Reveal every map room", "detail": "More than 1,300 rooms.", "group": "Exploration"},
       {"id": "cvbc.x.wharves", "name": "Find every Ferryman's Wharf", "group": "Exploration"},
@@ -105,7 +114,7 @@
       {"id": "cvbc.e.bad-ending", "name": "Bad ending", "detail": "There are three endings in all."},
       {"id": "cvbc.e.normal-ending", "name": "Normal ending", "detail": "About 12 hours for most players."},
       {"id": "cvbc.e.true-ending", "name": "True ending", "detail": "Needed for 100%, and for the last area to count."},
-      {"id": "cvbc.e.100-game-completion", "name": "100% game completion", "detail": "The Progress percentage on the System tab reads 100%."}
+      {"id": "cvbc.e.100-game-completion", "name": "100% game completion", "detail": "The Progress percentage on the System tab reads 100%. Pops the Perfectionist Hunter trophy, one of the rarest (about 0.1% on Steam early on)."}
     ]}
   ]
 }
