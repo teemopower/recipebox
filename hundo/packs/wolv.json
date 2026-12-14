@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 11,
-  "updated": "Dec 11, 2026",
+  "version": 12,
+  "updated": "Dec 13, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Added door-trial goals and where to find the secret 15th trial.",
+  "news": "Added goals for the 5 combat and 6 traversal door trials, plus Adamantium sweeps for each trial type.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -54,7 +54,12 @@
       {"id": "wolv.n.nightmare-doors-14-14", "name": "Nightmare Doors 14/14", "detail": "All 14 found. Finding every door earns the Pathways of the Mind Silver trophy."},
       {"id": "wolv.n.gauntlets-3", "name": "Clear all 3 gauntlet-style door trials", "detail": "One each on the first Madripoor trip, in Japan and back in Madripoor. Adamantium needs 40,000 points."},
       {"id": "wolv.n.bronze-14", "name": "Bronze or better on all 14 door trials", "detail": "The step before the secret 15th trial opens. A mix of combat tasks and timed platforming; PowerPyx rates them all easy."},
-      {"id": "wolv.n.cabin-replay", "name": "Replay a trial from the Nightmare Cabin", "detail": "After the story, any found trial can be rerun from the cabin to push your rank. Better scores pay more Adaptation XP."}
+      {"id": "wolv.n.cabin-replay", "name": "Replay a trial from the Nightmare Cabin", "detail": "After the story, any found trial can be rerun from the cabin to push your rank. Better scores pay more Adaptation XP."},
+      {"id": "wolv.n.combat-5", "name": "Clear all 5 combat door trials", "detail": "Kill-focused trials (a set number of foes, specific enemy types, or Critical Strikes). Adamantium times run from 45 s to 1:15, per allthings.how."},
+      {"id": "wolv.n.traversal-6", "name": "Clear all 6 traversal door trials", "detail": "Timed movement runs. Adamantium needs 43 to 57 seconds, per allthings.how."},
+      {"id": "wolv.n.adamantium-combat", "name": "Adamantium on all 5 combat door trials", "detail": "Optional; not needed for any trophy."},
+      {"id": "wolv.n.adamantium-traversal", "name": "Adamantium on all 6 traversal door trials", "detail": "Optional; not needed for any trophy."},
+      {"id": "wolv.n.adamantium-gauntlets", "name": "Adamantium on all 3 door gauntlets", "detail": "40,000 points each. Optional; not needed for any trophy."}
     ]},
     {"id": "feats", "name": "Combat feats & extras", "icon": "star", "note": "Trophy goals in our own words. The mission ones can be replayed if you miss them.", "items": [
       {"id": "wolv.f.parry-500", "name": "Land 500 parries", "group": "Combat"},
@@ -80,7 +85,7 @@
       {"id": "wolv.g.all-15-trials", "name": "Bronze or better on all 15 Nightmare Trials", "detail": "The 14 doors plus the secret one, then follow the trail outside for the trophy (allthings.how)."},
       {"id": "wolv.g.adamantium", "name": "Earn an Adamantium rating in a Nightmare Trial", "detail": "Any one trial is enough, and it's the only Adamantium the Platinum needs (PowerPyx). Tip: on the lowest difficulty you can't die, which makes gauntlets easier."},
       {"id": "wolv.g.secret-adamantium", "name": "Adamantium on the secret 15th trial", "detail": "A gauntlet with a 45,000-point target (the door gauntlets need 40,000)."},
-      {"id": "wolv.g.adamantium-all", "name": "Adamantium on every Nightmare Trial", "detail": "Not needed for trophies, just bragging rights. Traversal and combat targets are about 45-55 seconds."},
+      {"id": "wolv.g.adamantium-all", "name": "Adamantium on every Nightmare Trial", "detail": "Not needed for trophies, just bragging rights. Per allthings.how: traversal targets 43-57 s, combat 45 s to 1:15, door gauntlets 40,000 points, the secret trial 45,000."},
       {"id": "wolv.g.new-game-plus", "name": "Start New Game+", "detail": "Unlocks after the story."},
       {"id": "wolv.g.first-suit", "name": "Craft your first suit"},
       {"id": "wolv.g.wild-door", "name": "Find a Nightmare Door out in the world"},

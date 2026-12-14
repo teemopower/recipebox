@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 14,
-  "updated": "Dec 12, 2026",
+  "version": 15,
+  "updated": "Dec 13, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added full quest-log goals and the obstacle course time and reward.",
+  "news": "Added an all-mini-games goal.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -102,6 +102,7 @@
       {"id": "oot.q.cucco", "name": "Win the Cucco guessing game", "group": "Mini games"},
       {"id": "oot.q.obstacle", "name": "Beat Malon's obstacle course", "group": "Mini games", "detail": "Finish in under 40 seconds as an adult on Epona; the reward is a cow for Link's house. A bug that could stall this quest was fixed in version 1.1.2."},
       {"id": "oot.q.marathon", "name": "Race the running man", "group": "Mini games"},
+      {"id": "oot.q.mini-games-11", "name": "Play all 11 mini games", "detail": "GameWith counts 11: both shooting galleries, the chest game, Cucco guessing, Bombchu Bowling, fishing, the frogs, Dampé's race, the obstacle course, horseback archery, the marathon and the grave-digging tour (that makes 12 if you count both galleries).", "group": "Mini games"},
       {"id": "oot.q.potion-bug", "name": "Help the Castle Town potion seller with his bug problem", "detail": "New in the remake. Rewards a bottle and a refill.", "group": "Side quests"},
       {"id": "oot.q.cuccos-7", "name": "Round up all 7 Kakariko Cuccos", "detail": "As young Link. Talk to their owner once all seven are penned to get an empty bottle.", "group": "Side quests"},
       {"id": "oot.q.forest-stage", "name": "Find the Forest Stage in the Lost Woods", "detail": "A hidden hole leads to a stage of Deku Scrubs. Wear Happy Mask Shop masks there; each one gets a different reaction.", "group": "Side quests"},

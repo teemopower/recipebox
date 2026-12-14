@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 13,
-  "updated": "Dec 12, 2026",
+  "version": 14,
+  "updated": "Dec 13, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added XP statue goals for every area, a heart-fragment gate and the 100% trophy name.",
+  "news": "Added weapon goals for every area, two gated Legendaries, the 7 family finishers and a Judge trophy.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -58,10 +58,17 @@
       {"id": "cvbc.c.relics-clock-tower", "name": "All 5 relics in the Clock Tower", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
       {"id": "cvbc.c.relics-library", "name": "All 4 relics in the Library", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
       {"id": "cvbc.c.relics-hall-of-mirrors", "name": "All 4 relics in the Hall of Mirrors", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
-      {"id": "cvbc.c.weapons-main-hall", "name": "All 3 weapons in the Main Hall", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
-      {"id": "cvbc.c.weapons-notre-dame", "name": "All 4 weapons in Notre-Dame", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
-      {"id": "cvbc.c.weapons-clock-tower", "name": "All 3 weapons in the Clock Tower", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
-      {"id": "cvbc.c.weapons-library", "name": "All 3 weapons in the Library", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."}
+      {"id": "cvbc.c.weapons-main-hall", "name": "All 4 weapons in the Main Hall", "detail": "Per allthings.how's all-28 weapon guide (Oct 20), boss drops and side rooms included; gamerguides lists 3. Some chests need quick timing; one closes if you're too slow."},
+      {"id": "cvbc.c.weapons-notre-dame", "name": "All 5 weapons in Notre-Dame", "detail": "Per allthings.how's all-28 weapon guide (Oct 20), boss drops and side rooms included; gamerguides lists 4. Some chests need quick timing; one closes if you're too slow."},
+      {"id": "cvbc.c.weapons-clock-tower", "name": "All 4 weapons in the Clock Tower", "detail": "Per allthings.how's all-28 weapon guide (Oct 20), boss drops and side rooms included; gamerguides lists 3. Some chests need quick timing; one closes if you're too slow."},
+      {"id": "cvbc.c.weapons-library", "name": "All 3 weapons in the Library", "detail": "Per gamerguides' weapon checklist. Some chests need quick timing; one closes if you're too slow."},
+      {"id": "cvbc.c.weapons-paris", "name": "All 4 weapons in the Paris Streets", "detail": "Per allthings.how, one is a boss drop and one is a Legendary gated behind 7+ combined health and mana upgrades."},
+      {"id": "cvbc.c.weapons-cemetery", "name": "All 3 weapons in Holy Innocents' Cemetery", "detail": "Per allthings.how; one is a boss reward."},
+      {"id": "cvbc.c.weapons-catacombs", "name": "All 3 weapons in the Catacombs", "detail": "Per allthings.how."},
+      {"id": "cvbc.c.weapons-hall-of-mirrors", "name": "The weapon in the Hall of Mirrors", "detail": "Per allthings.how, a Legendary fist weapon."},
+      {"id": "cvbc.c.health-mana-7", "name": "Claim the Legendary blade that needs 7 health/mana upgrades", "detail": "A one-handed Legendary in the Paris Streets stays locked until you've found at least 7 health and mana upgrades combined. Oddly it has 75 ATK, not the usual 100."},
+      {"id": "cvbc.c.legend-whip", "name": "Earn the Legendary whip in Notre-Dame", "detail": "Only one specific boss fight there awards it, per allthings.how."},
+      {"id": "cvbc.c.finishers-7", "name": "Use every family's combo finisher", "detail": "Each of the 7 weapon families has its own finisher (drag, dash, dive, flurry, push, uppercut, shield bash). Legendaries add a unique effect on top."}
     ]},
     {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them. Gamerguides' full map also marks 80 challenge rooms, 18 puzzles, 17 lore entries and 5 keepsakes (its counts differ a little from ours: 145 XP statues, 23 Brave fragments, 13 ATK books, 38 tarot clues, 27 weapons).", "items": [
       {"id": "cvbc.x.xp-statues", "name": "Break all 147 XP statues", "group": "Exploration"},
@@ -106,6 +113,7 @@
       {"id": "cvbc.x.candles-666", "name": "Destroy 666 candles", "detail": "1,538 in the whole castle.", "group": "Trophy goals"},
       {"id": "cvbc.x.distance", "name": "Travel 19.86 km in total", "group": "Trophy goals"},
       {"id": "cvbc.x.holy-cross", "name": "Finish a regular enemy with Holy Cross while holding a whip", "group": "Trophy goals"},
+      {"id": "cvbc.x.judge-verdict", "name": "Survive The Judge's verdict", "detail": "Trophy: \"The King is dead, long live the King\" (allthings.how)."},
       {"id": "cvbc.x.speedrun", "name": "Beat the game in under 4 hours", "detail": "Needs its own run. Check the play time on the System tab.", "group": "Trophy goals"},
       {"id": "cvbc.x.mirrors-hall-5", "name": "Wake all 5 Mirrors of Life in the Hall of Mirrors", "detail": "Tied to a trophy.", "group": "Trophy goals"},
       {"id": "cvbc.x.platinum", "name": "Unlock every trophy", "detail": "Or all 29 achievements on Xbox and Steam.", "group": "Trophy goals"}
