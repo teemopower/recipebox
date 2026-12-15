@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 14,
-  "updated": "Dec 13, 2026",
+  "version": 15,
+  "updated": "Dec 14, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added weapon goals for every area, two gated Legendaries, the 7 family finishers and a Judge trophy.",
+  "news": "Added the final hideout chest and clearer tips on what counts toward 100%.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -40,7 +40,7 @@
       {"id": "cvbc.c.every-relic", "name": "All 44 Relics", "detail": "Per the latest detailed guides: 18 in Paris, 26 in the castle. 41 have effects and 3 Eyes only open a door; one is a Midnight Edition bonus. Early guides said 40. You can equip 3 at once. Per area (KeenGamer): Paris 6, Cemetery 6, Catacombs 6, Main Hall 7, Notre-Dame 5, Clock Tower 5, Library 4, Hall of Mirrors 4, Master's Quarters 1.", "group": "Gear"},
       {"id": "cvbc.c.all-stat-upgrades", "name": "All stat upgrades", "detail": "48 heart fragments and 28 stat books in all.", "group": "Upgrades"},
       {"id": "cvbc.c.brave-24", "name": "All 24 Brave heart fragments", "detail": "Every 4 raise max HP.", "group": "Upgrades"},
-      {"id": "cvbc.c.wise-24", "name": "All 24 Wise heart fragments", "detail": "Every 4 raise max MP.", "group": "Upgrades"},
+      {"id": "cvbc.c.wise-24", "name": "All 24 Wise heart fragments", "detail": "Every 4 raise max MP. Some guides call them Sage heart fragments.", "group": "Upgrades"},
       {"id": "cvbc.c.judge-scale", "name": "Tip The Judge's scale with 12+ heart fragments", "detail": "A gated spot opens once you carry at least 12 Brave and Wise heart fragments combined, per early guides.", "group": "Upgrades"},
       {"id": "cvbc.c.atk-14", "name": "All 14 ATK UP books", "group": "Upgrades"},
       {"id": "cvbc.c.def-14", "name": "All 14 DEF UP books", "group": "Upgrades"},
@@ -90,6 +90,7 @@
       {"id": "cvbc.x.clock-tower-secrets", "name": "Find all 36 secret areas in the Clock Tower", "detail": "Hidden passages, breakable walls and lever gates. Fewer than half hold anything.", "group": "Secrets"},
       {"id": "cvbc.x.mq-secrets", "name": "Find all 3 secret areas in the Master's Quarters", "group": "Secrets"},
       {"id": "cvbc.x.secret-sense-relic", "name": "Get the relic that senses nearby secrets", "detail": "Hidden in the Master's Quarters at the end of a climbing route. Makes hunting the rest much easier.", "group": "Secrets"},
+      {"id": "cvbc.x.hideout-chest", "name": "Open the chest in the last hideout before the final fight", "detail": "It holds the secret-sensing relic and pops its own achievement, per PlayNews.", "group": "Secrets"},
       {"id": "cvbc.x.secrets-257", "name": "Open all 257 secret areas", "detail": "172 hidden passages, 59 breakable walls, 20 lever gates and 6 smash floors. About half hold a pickup (per allthings.how).", "group": "Secrets"},
       {"id": "cvbc.x.paris-secrets", "name": "Find all 24 secret areas in Streets of Paris", "group": "Secrets"},
       {"id": "cvbc.x.cemetery-secrets", "name": "Find all 20 secret areas in Holy Innocents' Cemetery", "group": "Secrets"},
@@ -100,7 +101,7 @@
       {"id": "cvbc.x.mirrors-secrets", "name": "Find all 37 secret areas in the Hall of Mirrors", "group": "Secrets"},
       {"id": "cvbc.x.walls-59", "name": "Break all 59 breakable walls", "group": "Secrets"},
       {"id": "cvbc.x.levers-20", "name": "Open all 20 lever gates", "group": "Secrets"},
-      {"id": "cvbc.x.smash-6", "name": "Break through all 6 smash floors", "detail": "Five need a long drop; one has a golden crack.", "group": "Secrets"},
+      {"id": "cvbc.x.smash-6", "name": "Break through all 6 smash floors", "detail": "Five need a long drop; one has a golden crack. PlayNews counts 5 floors that only break to a Shatter attack from above: 3 in the Library, 1 in Notre-Dame, 1 in the Hall of Mirrors.", "group": "Secrets"},
       {"id": "cvbc.x.gate-of-flesh", "name": "Open the Gate of Flesh", "detail": "Needs all three Eye relics.", "group": "Secrets"},
       {"id": "cvbc.x.konami-code", "name": "Enter the classic code on the main menu", "detail": "The famous up-up-down-down code unlocks an outfit.", "group": "Secrets"},
       {"id": "cvbc.x.secret-arena", "name": "Find the secret arena", "detail": "Holds a Legendary fist weapon.", "group": "Secrets"},
@@ -122,7 +123,7 @@
       {"id": "cvbc.e.bad-ending", "name": "Bad ending", "detail": "There are three endings in all."},
       {"id": "cvbc.e.normal-ending", "name": "Normal ending", "detail": "About 12 hours for most players."},
       {"id": "cvbc.e.true-ending", "name": "True ending", "detail": "Needed for 100%, and for the last area to count."},
-      {"id": "cvbc.e.100-game-completion", "name": "100% game completion", "detail": "The Progress percentage on the System tab reads 100%. Pops the Perfectionist Hunter trophy, one of the rarest (about 0.1% on Steam early on)."}
+      {"id": "cvbc.e.100-game-completion", "name": "100% game completion", "detail": "The Progress percentage on the System tab reads 100%. Pops the Perfectionist Hunter trophy, one of the rarest (about 0.1% on Steam early on), and it's needed for the Platinum. A fully gold map doesn't guarantee 100%: walk up to background doors and step inside secret areas. Mirrors of Life, candles and enemy kills don't count."}
     ]}
   ]
 }

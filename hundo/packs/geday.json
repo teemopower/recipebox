@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 14,
-  "updated": "Dec 12, 2026",
+  "version": 15,
+  "updated": "Dec 14, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added Octus District as the 4th Horde map, Season 2 medals and Ranked Masters.",
+  "news": "Added Foundation, weekly and seasonal challenge goals for Horde and Versus.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -92,7 +92,8 @@
       {"id": "geday.h.classes", "name": "Max out Assault, Breacher, Marksman and Medic", "detail": "All 4 classes to their level cap (30 at launch)."},
       {"id": "geday.h.bulwark", "name": "Play a Horde mission as the Bulwark", "detail": "Season 2's defensive class (Dec 1). Its Ballistic Ward stops shots from the front but lets yours through; enemies can use it if they get behind it."},
       {"id": "geday.h.bulwark-max", "name": "Take the Bulwark to its level cap", "detail": ""},
-      {"id": "geday.h.terminate", "name": "Clear a Terminate objective on Octus District", "detail": "Season 2 adds Octus District to Blitz and Siege: wipe out a patrol, then beat a tougher boss."}
+      {"id": "geday.h.terminate", "name": "Clear a Terminate objective on Octus District", "detail": "Season 2 adds Octus District to Blitz and Siege: wipe out a patrol, then beat a tougher boss."},
+      {"id": "geday.h.weekly-challenge", "name": "Complete a weekly Horde challenge", "detail": "6 Horde challenges reset each week, worth 1,000 to 2,500 XP (featured mission, invasion events, heavy kills and more)."}
     ]},
     {"id": "versus", "name": "Versus", "icon": "trophy", "note": "Four achievements need online PvP. Season 2 (Dec 1, 2026) added Wingman, two remade classic maps and Warpath in Social Quickplay.", "items": [
       {"id": "geday.v.demolition", "name": "Let a planted Demolition bomb go off", "detail": ""},
@@ -109,7 +110,8 @@
       {"id": "geday.v.executioner-1", "name": "Earn an Executioner medal", "detail": "Season 2 adds 12 medals, 8 of them in the Executioner series."},
       {"id": "geday.v.executioner-8", "name": "Earn all 8 Executioner medals", "detail": "Season 2 medal series."},
       {"id": "geday.v.executioner-onyx", "name": "Earn the Onyx Executioner Cole medal", "detail": "Unlocks the Cole Train Rap main menu music."},
-      {"id": "geday.v.ranked-masters", "name": "Reach Masters rank in Ranked Versus", "detail": "Season 2 added leaderboards plus Masters and Grand Masters ranks for the top players. Crucible left Ranked."}
+      {"id": "geday.v.ranked-masters", "name": "Reach Masters rank in Ranked Versus", "detail": "Season 2 added leaderboards plus Masters and Grand Masters ranks for the top players. Crucible left Ranked."},
+      {"id": "geday.v.weekly-challenge", "name": "Complete a weekly Versus challenge", "detail": "6 Versus challenges reset each week, worth 1,000 to 5,000 XP; winning matches pays the most."}
     ]},
     {"id": "goals", "name": "Big goals", "icon": "trophy", "note": "55 achievements worth 1,000 Gamerscore (per guides). None reported missable.", "items": [
       {"id": "geday.g.finish-the-campaign-in-co-op", "name": "Finish the campaign in co-op", "detail": ""},
@@ -117,7 +119,9 @@
       {"id": "geday.g.insane-full", "name": "Insane run with every side mission and hidden item", "detail": "The big campaign capstone."},
       {"id": "geday.g.dead-serious", "name": "The full grind capstone", "detail": "100% campaign on Insane, 25,000 Versus kills, max player level and all four classes maxed."},
       {"id": "geday.g.1-000-gamerscore", "name": "1,000 Gamerscore", "detail": "Every achievement, including Horde and Versus."},
-      {"id": "geday.g.quartermaster", "name": "Pick up every weapon, grenade and Tactical Gear type", "detail": "At least one of each primary, secondary, sidearm and grenade, plus all Tactical Gear. Tied to an achievement."}
+      {"id": "geday.g.quartermaster", "name": "Pick up every weapon, grenade and Tactical Gear type", "detail": "At least one of each primary, secondary, sidearm and grenade, plus all Tactical Gear. Tied to an achievement."},
+      {"id": "geday.g.foundations-11", "name": "Finish all 11 Foundation challenges", "detail": "Permanent multiplayer challenges that never expire. Each gives a cosmetic; clearing all 11 adds the Arm Reload."},
+      {"id": "geday.g.seasonal-challenge", "name": "Complete a seasonal challenge", "detail": "Seasonal challenges last the whole 8-week season instead of resetting weekly. One Season 1 example asked for 20 kills each with three rifles."}
     ]}
   ]
 }
