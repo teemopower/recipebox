@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 15,
-  "updated": "Dec 14, 2026",
+  "version": 16,
+  "updated": "Dec 15, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added the final hideout chest and clearer tips on what counts toward 100%.",
+  "news": "Updated for patch 1.1.5, plus a goal for Mirror of Life teleporting.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -45,10 +45,11 @@
       {"id": "cvbc.c.atk-14", "name": "All 14 ATK UP books", "group": "Upgrades"},
       {"id": "cvbc.c.def-14", "name": "All 14 DEF UP books", "group": "Upgrades"},
       {"id": "cvbc.c.every-mirror-of-life", "name": "All 34 Mirrors of Life", "detail": "Activating them all earns a trophy.", "group": "Upgrades"},
+      {"id": "cvbc.c.mirror-teleport", "name": "Unlock teleporting between Mirrors of Life", "detail": "Makes the cleanup run much quicker. Since update 1.1.5 (Dec 2026), you can pick a Mirror on the map to see where it leads.", "group": "Upgrades"},
       {"id": "cvbc.c.every-clue", "name": "All 40 clues", "detail": "Finding every clue earns a trophy.", "group": "Secrets"},
       {"id": "cvbc.c.every-tarot-card-complete", "name": "Every Tarot Card complete", "detail": "15 cards to collect, plus the one you start with.", "group": "Arcana"},
       {"id": "cvbc.c.every-arcana-levelled", "name": "Every Arcana levelled", "detail": "All 42 Gifts across the 15 collected Arcana.", "group": "Arcana"},
-      {"id": "cvbc.c.spells-15", "name": "Learn all 15 spells", "detail": "Guides count spells separately from Arcana cards. Per early guides; the total may change.", "group": "Arcana"},
+      {"id": "cvbc.c.spells-15", "name": "Learn all 15 spells", "detail": "Guides count spells separately from Arcana cards. Per early guides; the total may change. Some spells have Works of Mercy to complete, and update 1.1.5 (Dec 2026) changed the requirements for some of them.", "group": "Arcana"},
       {"id": "cvbc.c.movement-5", "name": "All 5 movement skills", "group": "Abilities"},
       {"id": "cvbc.c.relics-paris", "name": "All 6 relics in Streets of Paris", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
       {"id": "cvbc.c.relics-cemetery", "name": "All 6 relics in Holy Innocents' Cemetery", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
@@ -70,7 +71,7 @@
       {"id": "cvbc.c.legend-whip", "name": "Earn the Legendary whip in Notre-Dame", "detail": "Only one specific boss fight there awards it, per allthings.how."},
       {"id": "cvbc.c.finishers-7", "name": "Use every family's combo finisher", "detail": "Each of the 7 weapon families has its own finisher (drag, dash, dive, flurry, push, uppercut, shield bash). Legendaries add a unique effect on top."}
     ]},
-    {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them. Gamerguides' full map also marks 80 challenge rooms, 18 puzzles, 17 lore entries and 5 keepsakes (its counts differ a little from ours: 145 XP statues, 23 Brave fragments, 13 ATK books, 38 tarot clues, 27 weapons).", "items": [
+    {"id": "extras", "name": "Secrets & trophy goals", "icon": "sports", "note": "30 trophies on PlayStation (29 achievements elsewhere). Turn Custom Mode off: it can block some of them. Update 1.1.5 (Dec 2026) added slow motion and more time on timed mechanisms, but both are Custom Mode options. Gamerguides' full map also marks 80 challenge rooms, 18 puzzles, 17 lore entries and 5 keepsakes (its counts differ a little from ours: 145 XP statues, 23 Brave fragments, 13 ATK books, 38 tarot clues, 27 weapons).", "items": [
       {"id": "cvbc.x.xp-statues", "name": "Break all 147 XP statues", "group": "Exploration"},
       {"id": "cvbc.x.xp-statues-paris", "name": "Break all 28 XP statues on the Streets of Paris", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
       {"id": "cvbc.x.xp-statues-cemetery", "name": "Break all 15 XP statues in Holy Innocents' Cemetery", "detail": "Per allthings.how's area-by-area collectible guide. Master's Quarters has none.", "group": "XP statues by area"},
@@ -123,7 +124,7 @@
       {"id": "cvbc.e.bad-ending", "name": "Bad ending", "detail": "There are three endings in all."},
       {"id": "cvbc.e.normal-ending", "name": "Normal ending", "detail": "About 12 hours for most players."},
       {"id": "cvbc.e.true-ending", "name": "True ending", "detail": "Needed for 100%, and for the last area to count."},
-      {"id": "cvbc.e.100-game-completion", "name": "100% game completion", "detail": "The Progress percentage on the System tab reads 100%. Pops the Perfectionist Hunter trophy, one of the rarest (about 0.1% on Steam early on), and it's needed for the Platinum. A fully gold map doesn't guarantee 100%: walk up to background doors and step inside secret areas. Mirrors of Life, candles and enemy kills don't count."}
+      {"id": "cvbc.e.100-game-completion", "name": "100% game completion", "detail": "The Progress percentage on the System tab reads 100%. Pops the Perfectionist Hunter trophy, one of the rarest (about 0.1% on Steam early on), and it's needed for the Platinum. A fully gold map doesn't guarantee 100% (update 1.1.5 also adjusted the colors for completed areas): walk up to background doors and step inside secret areas. Mirrors of Life, candles and enemy kills don't count."}
     ]}
   ]
 }
