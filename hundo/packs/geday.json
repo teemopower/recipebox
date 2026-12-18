@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 16,
-  "updated": "Dec 15, 2026",
+  "version": 17,
+  "updated": "Dec 17, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Gearsmas is live until Jan 5: added goals for event modes, missions and rewards.",
+  "news": "Added goals for the Season 2 characters and the Grand Masters rank; Gearsmas runs until Jan 5.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -109,9 +109,10 @@
       {"id": "geday.v.guardian", "name": "Play a Guardian match", "detail": "Back in Versus since the Nov 2 anniversary update. Each team has a leader; once yours falls, your team stops respawning."},
       {"id": "geday.v.guardian-win", "name": "Win a Guardian match", "detail": "If the clock runs low, both leaders are revealed."},
       {"id": "geday.v.executioner-1", "name": "Earn an Executioner medal", "detail": "Season 2 adds 12 medals, 8 of them in the Executioner series."},
-      {"id": "geday.v.executioner-8", "name": "Earn all 8 Executioner medals", "detail": "Season 2 medal series."},
+      {"id": "geday.v.executioner-8", "name": "Earn all 8 Executioner medals", "detail": "Season 2 medal series. Progress comes from landing executions as specific characters."},
       {"id": "geday.v.executioner-onyx", "name": "Earn the Onyx Executioner Cole medal", "detail": "Unlocks the Cole Train Rap main menu music."},
       {"id": "geday.v.ranked-masters", "name": "Reach Masters rank in Ranked Versus", "detail": "Season 2 added leaderboards plus Masters and Grand Masters ranks for the top players. Crucible left Ranked."},
+      {"id": "geday.v.ranked-grand-masters", "name": "Reach Grand Masters rank in Ranked Versus", "detail": "The other new top rank announced for Season 2, for players at the top of the ladder. It may arrive partway through the season."},
       {"id": "geday.v.weekly-challenge", "name": "Complete a weekly Versus challenge", "detail": "6 Versus challenges reset each week, worth 1,000 to 5,000 XP; winning matches pays the most."},
       {"id": "geday.v.event-mode", "name": "Play a limited-time Versus event mode", "detail": "Any event counts, so this one never expires. On now: Stay Frosty, a one-round Wingman with respawns and icy weapons, first team to 30 kills (Gearsmas, until Jan 5, 2027)."}
     ]},
@@ -124,7 +125,8 @@
       {"id": "geday.g.quartermaster", "name": "Pick up every weapon, grenade and Tactical Gear type", "detail": "At least one of each primary, secondary, sidearm and grenade, plus all Tactical Gear. Tied to an achievement."},
       {"id": "geday.g.foundations-11", "name": "Finish all 11 Foundation challenges", "detail": "Permanent multiplayer challenges that never expire. Each gives a cosmetic; clearing all 11 adds the Arm Reload."},
       {"id": "geday.g.seasonal-challenge", "name": "Complete a seasonal challenge", "detail": "Seasonal challenges last the whole 8-week season instead of resetting weekly. One Season 1 example asked for 20 kills each with three rifles."},
-      {"id": "geday.g.event-reward", "name": "Earn a reward from an event challenge", "detail": "Any event counts. Gearsmas (Dec 15, 2026 to Jan 5, 2027) has five cosmetics: two weapon sets, a pose, a banner and an emblem."}
+      {"id": "geday.g.event-reward", "name": "Earn a reward from an event challenge", "detail": "Any event counts. Gearsmas (Dec 15, 2026 to Jan 5, 2027) has five cosmetics: two weapon sets, a pose, a banner and an emblem."},
+      {"id": "geday.g.season-2-character", "name": "Play a match as a Season 2 character", "detail": "The season brings Cole, Baird, Queen Myrrah and General RAAM. Any one of them counts."}
     ]}
   ]
 }
