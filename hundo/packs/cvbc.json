@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 17,
-  "updated": "Dec 16, 2026",
+  "version": 18,
+  "updated": "Dec 18, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added the Catacombs keys, organ melody sheets, the Ferryman's Obol and an optional manor boss.",
+  "news": "Added the optional and hidden bosses, plus the organ and astrolabe puzzles.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -25,7 +25,10 @@
       {"id": "cvbc.b.bosses-defeated-12-16", "name": "Bosses defeated 12/14", "detail": "Keep hunting. Some bosses are optional."},
       {"id": "cvbc.b.bosses-defeated-16-16", "name": "All 14 bosses defeated", "detail": "Every boss down. Earlier versions of this list said 16."},
       {"id": "cvbc.b.encounters-18", "name": "Win all 18 boss fights", "detail": "Includes the four rematches. Notre-Dame has the most."},
-      {"id": "cvbc.b.manor-optional", "name": "Beat the optional boss in Belmont Manor", "detail": "Easy to miss because the main story doesn't need it."}
+      {"id": "cvbc.b.manor-optional", "name": "Beat the optional boss in Belmont Manor", "detail": "Easy to miss because the main story doesn't need it."},
+      {"id": "cvbc.b.catacombs-optional", "name": "Beat the optional boss in the Catacombs", "detail": "You need all three Eye relics to reach the lair."},
+      {"id": "cvbc.b.optional-3", "name": "Beat all 3 optional bosses", "detail": "KeenGamer marks three as optional: one in the Catacombs, one in Notre-Dame's chapel and one in Belmont Manor."},
+      {"id": "cvbc.b.virtue-boss", "name": "Beat the hidden boss behind the four virtue trials", "detail": "In Notre-Dame. Opens once all four trials are done, and you need it for the true ending."}
     ]},
     {"id": "collect", "name": "Collections", "icon": "list", "note": "The collections that count toward 100%.", "items": [
       {"id": "cvbc.c.every-weapon", "name": "All 28 weapons", "detail": "7 families with 4 each (Ordinary, Refined, Masterpiece, Legendary). The starting sword counts. Trophy goal.", "group": "Gear"},
@@ -88,6 +91,8 @@
       {"id": "cvbc.x.obol", "name": "Find the Ferryman's Obol", "detail": "It's in a boss's lair.", "group": "Exploration"},
       {"id": "cvbc.x.catacomb-keys-3", "name": "Find all 3 Catacombs keys", "detail": "Each one is named after a different figure.", "group": "Exploration"},
       {"id": "cvbc.x.melody-sheets-3", "name": "Find all 3 Melody Sheets", "detail": "You need them for the organ puzzle in Notre-Dame.", "group": "Exploration"},
+      {"id": "cvbc.x.organ", "name": "Solve the great organ puzzle in Notre-Dame", "detail": "Opens the way to a boss rematch.", "group": "Exploration"},
+      {"id": "cvbc.x.astrolabe", "name": "Solve the Planetarium astrolabe puzzle", "detail": "In the Library. It opens the way to a boss.", "group": "Exploration"},
       {"id": "cvbc.x.coffins-5", "name": "Survive all 5 Haunted Coffin encounters", "detail": "All in the cemetery.", "group": "Exploration"},
       {"id": "cvbc.x.coffin-chest", "name": "Open the chest sealed by the Haunted Coffins", "detail": "Unseals once all 5 coffins are cleared; the relic inside gives you a bat companion.", "group": "Exploration"},
       {"id": "cvbc.x.virtues-4", "name": "Ring all 4 virtue bells in Notre-Dame", "detail": "Each needs its matching spell equipped.", "group": "Exploration"},
