@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 18,
-  "updated": "Dec 18, 2026",
+  "version": 19,
+  "updated": "Dec 19, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added the optional and hidden bosses, plus the organ and astrolabe puzzles.",
+  "news": "Added goals for the road to the true ending, and clearer hints for all three endings.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -28,7 +28,7 @@
       {"id": "cvbc.b.manor-optional", "name": "Beat the optional boss in Belmont Manor", "detail": "Easy to miss because the main story doesn't need it."},
       {"id": "cvbc.b.catacombs-optional", "name": "Beat the optional boss in the Catacombs", "detail": "You need all three Eye relics to reach the lair."},
       {"id": "cvbc.b.optional-3", "name": "Beat all 3 optional bosses", "detail": "KeenGamer marks three as optional: one in the Catacombs, one in Notre-Dame's chapel and one in Belmont Manor."},
-      {"id": "cvbc.b.virtue-boss", "name": "Beat the hidden boss behind the four virtue trials", "detail": "In Notre-Dame. Opens once all four trials are done, and you need it for the true ending."}
+      {"id": "cvbc.b.virtue-boss", "name": "Beat the hidden boss behind the four virtue trials", "detail": "In Notre-Dame. Opens once all four trials are done, and you need it for the true ending. Winning also pops a trophy and unlocks an outfit."}
     ]},
     {"id": "collect", "name": "Collections", "icon": "list", "note": "The collections that count toward 100%.", "items": [
       {"id": "cvbc.c.every-weapon", "name": "All 28 weapons", "detail": "7 families with 4 each (Ordinary, Refined, Masterpiece, Legendary). The starting sword counts. Trophy goal.", "group": "Gear"},
@@ -130,9 +130,13 @@
       {"id": "cvbc.x.platinum", "name": "Unlock every trophy", "detail": "Or all 29 achievements on Xbox and Steam.", "group": "Trophy goals"}
     ]},
     {"id": "endings", "name": "Endings", "icon": "star", "note": "See all three endings.", "items": [
-      {"id": "cvbc.e.bad-ending", "name": "Bad ending", "detail": "There are three endings in all."},
-      {"id": "cvbc.e.normal-ending", "name": "Normal ending", "detail": "About 12 hours for most players."},
-      {"id": "cvbc.e.true-ending", "name": "True ending", "detail": "Needed for 100%, and for the last area to count."},
+      {"id": "cvbc.e.bad-ending", "name": "Bad ending", "detail": "One of three. It comes from walking into a trap in the Clock Tower unprepared, and you can resume your save afterwards. Has its own trophy."},
+      {"id": "cvbc.e.normal-ending", "name": "Normal ending", "detail": "About 12 hours for most players. Disarm the Clock Tower trap first, then leave it alone: touching it again can set it off. You can resume afterwards, and it has its own trophy."},
+      {"id": "cvbc.e.true-ending", "name": "True ending", "detail": "Needed for 100%, and for the last area to count. Once the final boss falls you have only about 12 seconds to cast the right spell; miss it and you get the normal ending."},
+      {"id": "cvbc.e.virtue-arcana-4", "name": "Collect the 4 Arcana behind the virtue trials", "detail": "The Warrior, the Sage, the Judge and the Whisperer. Each one opens the way to a virtue trial, per KeenGamer."},
+      {"id": "cvbc.e.seals-4", "name": "Break the 4 seals on the way to Belmont Manor", "detail": "They're spread around the castle, and you need them gone to earn the Sage."},
+      {"id": "cvbc.e.absolution", "name": "Earn the spell that unlocks the true ending", "detail": "Your prize for beating the hidden boss behind the virtue trials. Equip it before the final battle."},
+      {"id": "cvbc.e.ending-outfit", "name": "Earn the outfit tied to the bad ending", "detail": "Keep playing from the same save afterwards with Resume."},
       {"id": "cvbc.e.100-game-completion", "name": "100% game completion", "detail": "The Progress percentage on the System tab reads 100%. Pops the Perfectionist Hunter trophy, one of the rarest (about 0.1% on Steam early on), and it's needed for the Platinum. A fully gold map doesn't guarantee 100% (update 1.1.5 also adjusted the colors for completed areas): walk up to background doors and step inside secret areas. Mirrors of Life, candles and enemy kills don't count."}
     ]}
   ]

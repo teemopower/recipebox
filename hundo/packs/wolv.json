@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 14,
-  "updated": "Dec 18, 2026",
+  "version": 15,
+  "updated": "Dec 19, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Added the free December update: four new trials, a new suit, permadeath and new combat moves.",
+  "news": "Cleared up where the December trials start and how to earn the new suit.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -66,7 +66,8 @@
       {"id": "wolv.n.dec-boss-rush", "name": "Clear the boss rush, Rogue's Gallery", "detail": "Three of the toughest boss fights, back to back.", "group": "December update"},
       {"id": "wolv.n.dec-team-up", "name": "Clear the team-up trial, With Friends Like These", "detail": "Each wave brings in a new ally who gives Logan a different boost.", "group": "December update"},
       {"id": "wolv.n.dec-rage-room", "name": "Finish a run of the Rage Room", "detail": "Timed rounds of pure destruction. Do as much damage as you can before the clock runs out.", "group": "December update"},
-      {"id": "wolv.n.dec-all-4", "name": "Play all 4 Nightmare Trials from the December update", "detail": "Free update from Dec 4, 2026. These come on top of the 14 doors and the secret 15th trial.", "group": "December update"}
+      {"id": "wolv.n.dec-all-4", "name": "Play all 4 Nightmare Trials from the December update", "detail": "Free update from Dec 4, 2026. These come on top of the 14 doors and the secret 15th trial.", "group": "December update"},
+      {"id": "wolv.n.dec-cards", "name": "Find the December challenge cards in the Nightmare Cabin", "detail": "The new trials start here. Update the game to version 1.003.000 or later, then enter the cabin from a story save.", "group": "December update"}
     ]},
     {"id": "feats", "name": "Combat feats & extras", "icon": "star", "note": "Trophy goals in our own words. The mission ones can be replayed if you miss them.", "items": [
       {"id": "wolv.f.parry-500", "name": "Land 500 parries", "group": "Combat"},
@@ -115,8 +116,8 @@
       {"id": "wolv.g.gold-4", "name": "Earn all 4 Gold trophies"},
       {"id": "wolv.g.every-trophy", "name": "Every trophy", "detail": "42 trophies, none missable. Difficulty doesn't matter."},
       {"id": "wolv.g.chapter-select-cleanup", "name": "Use chapter select to sweep up missed collectibles", "detail": "Opens after your second Nightmare Door, from the bed in the Nightmare Cabin; progress carries over."},
-      {"id": "wolv.g.dec-suit", "name": "Fully unlock the Bone Claw Animated suit", "detail": "Added in the December update. Playing through most of the new Nightmare Trials earns the pieces.", "group": "December update"},
-      {"id": "wolv.g.dec-permadeath-start", "name": "Start a permadeath run", "detail": "A Challenge Level added in the December update. Any death, even a fall, sends you back to the start of the story.", "group": "December update"},
+      {"id": "wolv.g.dec-suit", "name": "Fully unlock the Bone Claw Animated suit", "detail": "Added in the December update. Playing through most of the new Nightmare Trials earns the pieces; each trial's reward display shows whether it holds one.", "group": "December update"},
+      {"id": "wolv.g.dec-permadeath-start", "name": "Start a permadeath run", "detail": "A Challenge Level added in the December update. Any death, even a fall, sends you back to the start of the story. One guide (NerdBurglars) says it belongs to New Game+, so finish the story first.", "group": "December update"},
       {"id": "wolv.g.dec-permadeath-finish", "name": "Finish the story in permadeath", "detail": "One life from start to finish. The ultimate bragging right.", "group": "December update"},
       {"id": "wolv.g.dec-techniques-4", "name": "Use all 4 new combat techniques", "detail": "Get Behind (leap over basic enemies), Whirling Ender, Extended Combo and Helix Conversion (trade Rage for Special Techniques).", "group": "December update"},
       {"id": "wolv.g.dec-adaptations-2", "name": "Try both new adaptations", "detail": "Heated Charge and Heated Savage Sprinter, both built around Hot Claws.", "group": "December update"}
