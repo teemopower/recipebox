@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 17,
-  "updated": "Dec 18, 2026",
+  "version": 18,
+  "updated": "Dec 20, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added all four beds that lead to the Hall of Fallen Foes and a best-time goal.",
+  "news": "Added two remake features: Threads of Time recaps and the Conversation Log.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -123,6 +123,8 @@
       {"id": "oot.q.threads-of-time", "name": "Open the Threads of Time tapestry", "detail": "The remake's progress tapestry, unlocked early in the adventure. Main goals and side activities fill it in.", "group": "Side quests"},
       {"id": "oot.q.threads-rumor", "name": "Fill in a tapestry piece by following a rumor", "detail": "Townsfolk rumors point to secrets that add pieces. Some pieces are missable if you skip side content.", "group": "Side quests"},
       {"id": "oot.q.threads-full", "name": "Fill in the whole Threads of Time tapestry", "detail": "Main goals and side activities fill it. It doesn't track Heart Pieces, Gold Skulltulas, Big Poes or bottles, so check those separately.", "group": "Side quests"},
+      {"id": "oot.q.threads-recap", "name": "Watch a recap from the Threads of Time", "detail": "Pick any finished entry in the pause menu to replay a short summary of it, per finalboss.io.", "group": "Side quests"},
+      {"id": "oot.q.conversation-log", "name": "Reread a line with the Conversation Log", "detail": "New in the remake: before a conversation ends you can scroll back through what was said, so a missed hint is never lost.", "group": "Side quests"},
       {"id": "oot.q.log-side-7", "name": "Finish all 7 side quests in the quest log", "detail": "The remake's quest log tracks 20 quests: 13 main and 7 side. The side ones pay out songs, magic, Epona and the best sword.", "group": "Side quests"},
       {"id": "oot.q.log-all-20", "name": "Clear the whole quest log (20/20)", "detail": "All 13 main quests plus all 7 side quests, per gamertagmythras' quest list.", "group": "Side quests"}
     ]},

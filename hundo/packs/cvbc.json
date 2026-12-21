@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 19,
-  "updated": "Dec 19, 2026",
+  "version": 20,
+  "updated": "Dec 20, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added goals for the road to the true ending, and clearer hints for all three endings.",
+  "news": "Added trophy goals for heart fragments, endings and bosses, plus a platinum plan.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -52,7 +52,7 @@
       {"id": "cvbc.c.mirror-teleport", "name": "Unlock teleporting between Mirrors of Life", "detail": "Makes the cleanup run much quicker. Since update 1.1.5 (Dec 2026), you can pick a Mirror on the map to see where it leads.", "group": "Upgrades"},
       {"id": "cvbc.c.every-clue", "name": "All 40 clues", "detail": "Finding every clue earns a trophy.", "group": "Secrets"},
       {"id": "cvbc.c.every-tarot-card-complete", "name": "Every Tarot Card complete", "detail": "15 cards to collect, plus the one you start with.", "group": "Arcana"},
-      {"id": "cvbc.c.every-arcana-levelled", "name": "Every Arcana levelled", "detail": "All 42 Gifts across the 15 collected Arcana.", "group": "Arcana"},
+      {"id": "cvbc.c.every-arcana-levelled", "name": "Every Arcana levelled", "detail": "All 42 Gifts across the 15 collected Arcana. Unlocking every blessing for every Arcana pops a Gold trophy.", "group": "Arcana"},
       {"id": "cvbc.c.spells-15", "name": "Learn all 15 spells", "detail": "Guides count spells separately from Arcana cards. Per early guides; the total may change. Some spells have Works of Mercy to complete, and update 1.1.5 (Dec 2026) changed the requirements for some of them.", "group": "Arcana"},
       {"id": "cvbc.c.movement-5", "name": "All 5 movement skills", "group": "Abilities"},
       {"id": "cvbc.c.relics-paris", "name": "All 6 relics in Streets of Paris", "detail": "Per KeenGamer's relic guide. Some chests need a later ability, so come back for them.", "group": "Relics by area"},
@@ -123,11 +123,14 @@
       {"id": "cvbc.x.keepsakes-5", "name": "Find all 5 keepsakes", "detail": "Per the gamerguides map count.", "group": "Exploration"},
       {"id": "cvbc.x.candles-666", "name": "Destroy 666 candles", "detail": "1,538 in the whole castle.", "group": "Trophy goals"},
       {"id": "cvbc.x.distance", "name": "Travel 19.86 km in total", "group": "Trophy goals"},
-      {"id": "cvbc.x.holy-cross", "name": "Finish a regular enemy with Holy Cross while holding a whip", "group": "Trophy goals"},
+      {"id": "cvbc.x.holy-cross", "name": "Finish a regular enemy with Holy Cross while holding a whip", "group": "Trophy goals", "detail": "NerdBurglars words this trophy (True Belmont) as a kill with the spell won from the boss called The Fallen while a whip is equipped; if Holy Cross doesn't pop it, try that spell."},
       {"id": "cvbc.x.judge-verdict", "name": "Survive The Judge's verdict", "detail": "Trophy: \"The King is dead, long live the King\" (allthings.how)."},
-      {"id": "cvbc.x.speedrun", "name": "Beat the game in under 4 hours", "detail": "Needs its own run. Check the play time on the System tab.", "group": "Trophy goals"},
+      {"id": "cvbc.x.speedrun", "name": "Beat the game in under 4 hours", "detail": "Needs its own run. Check the play time on the System tab. Start a new save for it and skip optional areas.", "group": "Trophy goals"},
       {"id": "cvbc.x.mirrors-hall-5", "name": "Wake all 5 Mirrors of Life in the Hall of Mirrors", "detail": "Tied to a trophy.", "group": "Trophy goals"},
-      {"id": "cvbc.x.platinum", "name": "Unlock every trophy", "detail": "Or all 29 achievements on Xbox and Steam.", "group": "Trophy goals"}
+      {"id": "cvbc.x.platinum", "name": "Unlock every trophy", "detail": "Or all 29 achievements on Xbox and Steam. Per NerdBurglars (Dec 9): difficulty 5/10, about 20 to 35 hours, no missable trophies, no difficulty trophies and no New Game+ needed. Plan on two saves: one to explore everything and a fresh one for the under-4-hour run.", "group": "Trophy goals"},
+      {"id": "cvbc.x.collector", "name": "Collect all 48 heart fragments", "detail": "All 24 Brave plus all 24 Wise. Together they pop the Collector trophy (NerdBurglars).", "group": "Trophy goals"},
+      {"id": "cvbc.x.ending-trophies", "name": "Earn all 3 ending trophies", "detail": "Bad, normal and true each have their own. Resume after the first two to keep going on the same save.", "group": "Trophy goals"},
+      {"id": "cvbc.x.boss-trophies", "name": "Earn every boss trophy", "detail": "NerdBurglars lists 12 trophies for beating specific bosses (most hidden), plus one for surviving The Judge's verdict.", "group": "Trophy goals"}
     ]},
     {"id": "endings", "name": "Endings", "icon": "star", "note": "See all three endings.", "items": [
       {"id": "cvbc.e.bad-ending", "name": "Bad ending", "detail": "One of three. It comes from walking into a trap in the Clock Tower unprepared, and you can resume your save afterwards. Has its own trophy."},
