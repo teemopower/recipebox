@@ -2,11 +2,11 @@
   "id": "cvbc",
   "title": "Castlevania: Belmont's Curse",
   "subtitle": "100% completion checklist",
-  "version": 21,
-  "updated": "Dec 21, 2026",
+  "version": 22,
+  "updated": "Dec 22, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by KONAMI. Castlevania is a trademark of KONAMI.",
   "colors": ["#B3123A", "#6E3BA8"],
-  "news": "Added goals for every Bronze, Silver and Gold trophy, plus speedrun and Custom Mode tips.",
+  "news": "Added goals for the 12 non-hidden and 4 hidden bonus trophies, plus tips for the verdict and the hidden roof.",
   "categories": [
     {"id": "areas", "name": "Explore every area", "icon": "map", "note": "Each area shows its own completion percentage in the game. 1,765 completion parts across all 9 areas.", "items": [
       {"id": "cvbc.a.streets-of-paris-100", "name": "Streets of Paris: 100%", "detail": "319 completion parts: rooms, items, doors and more."},
@@ -96,7 +96,7 @@
       {"id": "cvbc.x.coffins-5", "name": "Survive all 5 Haunted Coffin encounters", "detail": "All in the cemetery.", "group": "Exploration"},
       {"id": "cvbc.x.coffin-chest", "name": "Open the chest sealed by the Haunted Coffins", "detail": "Unseals once all 5 coffins are cleared; the relic inside gives you a bat companion.", "group": "Exploration"},
       {"id": "cvbc.x.virtues-4", "name": "Ring all 4 virtue bells in Notre-Dame", "detail": "Each needs its matching spell equipped.", "group": "Exploration"},
-      {"id": "cvbc.x.roof-riddle", "name": "Solve the hidden-roof riddle in the Master's Quarters", "group": "Secrets", "detail": "space4games ties a trophy (\"Always the same roof\") to a hidden spot on top of the Sanctuary of Solitude, reached with whip anchors; a Gloomstone relic hints at it. PlayNews names a hideout-chest achievement instead; they may be the same trophy."},
+      {"id": "cvbc.x.roof-riddle", "name": "Solve the hidden-roof riddle in the Master's Quarters", "group": "Secrets", "detail": "space4games ties a trophy (\"Always the same roof\") to a hidden spot on top of the Sanctuary of Solitude, reached with whip anchors; a Gloomstone relic hints at it. PlayNews names a hideout-chest achievement instead; they may be the same trophy. grindnstrat places it on the roof above the Master's Quarters arena, with hidden items to find there."},
       {"id": "cvbc.x.clock-tower-secrets", "name": "Find all 36 secret areas in the Clock Tower", "detail": "Hidden passages, breakable walls and lever gates. Fewer than half hold anything.", "group": "Secrets"},
       {"id": "cvbc.x.mq-secrets", "name": "Find all 3 secret areas in the Master's Quarters", "group": "Secrets"},
       {"id": "cvbc.x.secret-sense-relic", "name": "Get the relic that senses nearby secrets", "detail": "Hidden in the Master's Quarters at the end of a climbing route. Makes hunting the rest much easier.", "group": "Secrets"},
@@ -124,7 +124,7 @@
       {"id": "cvbc.x.candles-666", "name": "Destroy 666 candles", "detail": "1,538 in the whole castle.", "group": "Trophy goals"},
       {"id": "cvbc.x.distance", "name": "Travel 19.86 km in total", "group": "Trophy goals"},
       {"id": "cvbc.x.holy-cross", "name": "Finish a regular enemy with Holy Cross while holding a whip", "group": "Trophy goals", "detail": "NerdBurglars words this trophy (True Belmont) as a kill with the spell won from the boss called The Fallen while a whip is equipped; if Holy Cross doesn't pop it, try that spell."},
-      {"id": "cvbc.x.judge-verdict", "name": "Survive The Judge's verdict", "detail": "Trophy: \"The King is dead, long live the King\" (allthings.how)."},
+      {"id": "cvbc.x.judge-verdict", "name": "Survive The Judge's verdict", "detail": "Trophy: \"The King is dead, long live the King\" (allthings.how). grindnstrat says you need max health and mana (180 each) to survive it."},
       {"id": "cvbc.x.speedrun", "name": "Beat the game in under 4 hours", "detail": "Needs its own run. Check the play time on the System tab. Start a new save for it and skip optional areas. Exactly 4:00 fails, and reaching the bad ending doesn't count as finishing (space4games).", "group": "Trophy goals"},
       {"id": "cvbc.x.mirrors-hall-5", "name": "Wake all 5 Mirrors of Life in the Hall of Mirrors", "detail": "Tied to a trophy.", "group": "Trophy goals"},
       {"id": "cvbc.x.platinum", "name": "Unlock every trophy", "detail": "Or all 29 achievements on Xbox and Steam. Per NerdBurglars (Dec 9): difficulty 5/10, about 20 to 35 hours, no missable trophies, no difficulty trophies and no New Game+ needed. Plan on two saves: one to explore everything and a fresh one for the under-4-hour run. Keep Custom Mode off from the start: it blocks some trophies (space4games).", "group": "Trophy goals"},
@@ -133,11 +133,13 @@
       {"id": "cvbc.x.boss-trophies", "name": "Earn every boss trophy", "detail": "NerdBurglars lists 12 trophies for beating specific bosses (most hidden), plus one for surviving The Judge's verdict.", "group": "Trophy goals"},
       {"id": "cvbc.x.bronze-14", "name": "Earn all 14 Bronze trophies", "detail": "PS5 list: 30 trophies (14 Bronze, 10 Silver, 5 Gold, 1 Platinum), per space4games.", "group": "Trophy goals"},
       {"id": "cvbc.x.silver-10", "name": "Earn all 10 Silver trophies", "detail": "Endings, heart fragments, Mirrors of Life, clues, a Legendary weapon and the toughest bosses.", "group": "Trophy goals"},
-      {"id": "cvbc.x.gold-5", "name": "Earn all 5 Gold trophies", "detail": "True ending, the under-4-hour run, every Arcana blessing, all 28 weapons and 100% completion.", "group": "Trophy goals"}
+      {"id": "cvbc.x.gold-5", "name": "Earn all 5 Gold trophies", "detail": "True ending, the under-4-hour run, every Arcana blessing, all 28 weapons and 100% completion.", "group": "Trophy goals"},
+      {"id": "cvbc.x.standard-12", "name": "Earn all 12 non-hidden trophies", "detail": "Per grindnstrat: travel, candles, weapon families, a Legendary, all weapons, Mirrors of Life, clues, heart upgrades, Arcana blessings, 100%, the speedrun and the hidden roof.", "group": "Trophy goals"},
+      {"id": "cvbc.x.hidden-misc-4", "name": "Earn all 4 hidden bonus trophies", "detail": "Per grindnstrat: the whip-and-spell kill plus one trophy for each of the 3 endings. Boss trophies are hidden too, but listed separately.", "group": "Trophy goals"}
     ]},
     {"id": "endings", "name": "Endings", "icon": "star", "note": "See all three endings.", "items": [
       {"id": "cvbc.e.bad-ending", "name": "Bad ending", "detail": "One of three. It comes from walking into a trap in the Clock Tower unprepared, and you can resume your save afterwards. Has its own trophy."},
-      {"id": "cvbc.e.normal-ending", "name": "Normal ending", "detail": "About 12 hours for most players. Disarm the Clock Tower trap first, then leave it alone: touching it again can set it off. You can resume afterwards, and it has its own trophy."},
+      {"id": "cvbc.e.normal-ending", "name": "Normal ending", "detail": "About 12 hours for most players. Disarm the Clock Tower trap first, then leave it alone: touching it again can set it off. You can resume afterwards, and it has its own trophy. grindnstrat words it as using a soul-draining skill to get past the cursed clock mechanism."},
       {"id": "cvbc.e.true-ending", "name": "True ending", "detail": "Needed for 100%, and for the last area to count. Once the final boss falls you have only about 12 seconds to cast the right spell; miss it and you get the normal ending."},
       {"id": "cvbc.e.virtue-arcana-4", "name": "Collect the 4 Arcana behind the virtue trials", "detail": "The Warrior, the Sage, the Judge and the Whisperer. Each one opens the way to a virtue trial, per KeenGamer."},
       {"id": "cvbc.e.seals-4", "name": "Break the 4 seals on the way to Belmont Manor", "detail": "They're spread around the castle, and you need them gone to earn the Sage."},
