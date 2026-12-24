@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 19,
-  "updated": "Dec 21, 2026",
+  "version": 20,
+  "updated": "Dec 23, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added per-faction Executioner medal goals and the new menu music kits; Gearsmas runs until Jan 5.",
+  "news": "Added Bulwark class and weapon mod goals and the Octus Revenant skin; Gearsmas runs until Jan 5.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -92,6 +92,8 @@
       {"id": "geday.h.classes", "name": "Max out Assault, Breacher, Marksman and Medic", "detail": "All 4 classes to their level cap (30 at launch)."},
       {"id": "geday.h.bulwark", "name": "Play a Horde mission as the Bulwark", "detail": "Season 2's defensive class (Dec 1). Its Ballistic Ward stops shots from the front but lets yours through; enemies can use it if they get behind it."},
       {"id": "geday.h.bulwark-max", "name": "Take the Bulwark to its level cap", "detail": ""},
+      {"id": "geday.h.bulwark-class-mods", "name": "Try all 4 Bulwark class mods", "detail": "Scorched Earth, Fire Support, Dual Housing and Concussion Lattice, per BoostRoom."},
+      {"id": "geday.h.bulwark-weapon-mods", "name": "Unlock all 3 Season 2 weapon mods", "detail": "Acceleration Receiver (Prototype Lancer), Hazard Rounds (Incinerator) and Cluster Rounds (Gut-Puncher). They open through Bulwark progression, cost Weapon Parts and work on other classes too (BoostRoom)."},
       {"id": "geday.h.terminate", "name": "Clear a Terminate objective on Octus District", "detail": "Season 2 adds Octus District to Blitz and Siege: wipe out a patrol, then beat a tougher boss."},
       {"id": "geday.h.weekly-challenge", "name": "Complete a weekly Horde challenge", "detail": "6 Horde challenges reset each week, worth 1,000 to 2,500 XP (featured mission, invasion events, heavy kills and more)."},
       {"id": "geday.h.event-mission", "name": "Play a limited-time Horde event mission", "detail": "Any event counts, so this one never expires. On now: Holiday Hostility on Octus District, part of Gearsmas (Dec 15, 2026 to Jan 5, 2027)."},
@@ -130,7 +132,8 @@
       {"id": "geday.g.foundations-11", "name": "Finish all 11 Foundation challenges", "detail": "Permanent multiplayer challenges that never expire. Each gives a cosmetic; clearing all 11 adds the Arm Reload."},
       {"id": "geday.g.seasonal-challenge", "name": "Complete a seasonal challenge", "detail": "Seasonal challenges last the whole 8-week season instead of resetting weekly. One Season 1 example asked for 20 kills each with three rifles."},
       {"id": "geday.g.event-reward", "name": "Earn a reward from an event challenge", "detail": "Any event counts. Gearsmas (Dec 15, 2026 to Jan 5, 2027) has five cosmetics: two weapon sets, a pose, a banner and an emblem."},
-      {"id": "geday.g.season-2-character", "name": "Play a match as a Season 2 character", "detail": "The season brings Cole, Baird, Queen Myrrah and General RAAM. Any one of them counts."}
+      {"id": "geday.g.season-2-character", "name": "Play a match as a Season 2 character", "detail": "The season brings Cole, Baird, Queen Myrrah and General RAAM. Any one of them counts."},
+      {"id": "geday.g.octus-revenant", "name": "Unlock the Octus Revenant legendary skin", "detail": "Tied to the Dead Serious capstone achievement, per BoostRoom."}
     ]}
   ]
 }

@@ -2,11 +2,11 @@
   "id": "wolv",
   "title": "Marvel's Wolverine",
   "subtitle": "PS5 100% checklist",
-  "version": 18,
-  "updated": "Dec 22, 2026",
+  "version": 19,
+  "updated": "Dec 23, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Marvel, Insomniac Games or Sony Interactive Entertainment. Marvel's Wolverine is a trademark of its respective owners.",
   "colors": ["#F5C518", "#2B6CB0"],
-  "news": "Added goals for story suits in New Game+ and keeping combos through dodges.",
+  "news": "Added the six new Idols and two December update options as goals.",
   "categories": [
     {"id": "story", "name": "Story", "icon": "map", "note": "Logan's trip, region by region, across 30 missions. Spoiler-free. Mission replay lets you go back for anything you missed.", "items": [
       {"id": "wolv.s.finish-the-canada-chapter", "name": "Finish the Canada chapter", "detail": "Logan's opening stretch in the Canadian wilds."},
@@ -69,6 +69,7 @@
       {"id": "wolv.n.dec-all-4", "name": "Play all 4 Nightmare Trials from the December update", "detail": "Free update from Dec 4, 2026. These come on top of the 14 doors and the secret 15th trial.", "group": "December update"},
       {"id": "wolv.n.dec-endless-tiers", "name": "Reach the high tiers of We Only Got Forever", "detail": "Every few waves Logan is moved to a new spot, and a surprise waits in the higher tiers, per the PlayStation Blog.", "group": "December update"},
       {"id": "wolv.n.dec-endless-allies", "name": "Run the endless gauntlet with an ally-summoning Idol", "detail": "Some of the new Idols bring helpers into the fight. Stack buffs and drawbacks as the tiers climb.", "group": "December update"},
+      {"id": "wolv.n.dec-idols-6", "name": "Try all 6 new Nightmare Mode Idols", "detail": "The December update (1.003.000) added six new Idols, each with its own buffs and drawbacks (FandomWire).", "group": "December update"},
       {"id": "wolv.n.dec-rage-best", "name": "Beat your own Rage Room score", "detail": "The goal is the highest score you can get, so run it again and top your first try.", "group": "December update"},
       {"id": "wolv.n.dec-cards", "name": "Find the December challenge cards in the Nightmare Cabin", "detail": "The new trials start here. Update the game to version 1.003.000 or later, then enter the cabin from a story save.", "group": "December update"}
     ]},
@@ -125,6 +126,8 @@
       {"id": "wolv.g.dec-techniques-4", "name": "Use all 4 new combat techniques", "detail": "Get Behind (leap over basic enemies), Whirling Ender, Extended Combo and Helix Conversion (trade Rage for Special Techniques).", "group": "December update"},
       {"id": "wolv.g.dec-dodge-combo", "name": "Keep a combo going through a dodge", "detail": "Since the December update, dodging no longer resets your combo, and there's a new Perfect Dodge animation (KeenGamer).", "group": "December update"},
       {"id": "wolv.g.ng-story-suit", "name": "Wear a story suit in New Game+", "detail": "An option from the December update lets you use the story's own suits in New Game+ (KeenGamer, PlayStation Blog).", "group": "December update"},
+      {"id": "wolv.g.no-traversal-highlight", "name": "Clear a region with Traversal Highlight turned off", "detail": "A December update option hides the white marks on climbing, launch and vault points. Find your own way for a tougher, cleaner run.", "group": "December update"},
+      {"id": "wolv.g.motorcycle-rerun", "name": "Replay a motorcycle section after the December update", "detail": "The update rebalanced the difficulty of the motorcycle segments; use mission replay to try one again.", "group": "December update"},
       {"id": "wolv.g.dec-adaptations-2", "name": "Try both new adaptations", "detail": "Heated Charge and Heated Savage Sprinter, both built around Hot Claws.", "group": "December update"},
       {"id": "wolv.g.dec-heated-charge", "name": "Recharge a Special Technique instantly with Heated Charge", "detail": "With Hot Claws active, using a Special Technique recharges that same technique.", "group": "December update"},
       {"id": "wolv.g.dec-heated-sprinter", "name": "Light up Hot Claws with Savage Sprinter", "detail": "With Heated Savage Sprinter equipped, hit two or more enemies with Savage Sprinter.", "group": "December update"}
