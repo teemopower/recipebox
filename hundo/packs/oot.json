@@ -2,11 +2,11 @@
   "id": "oot",
   "title": "Ocarina of Time",
   "subtitle": "Switch 2 remake checklist",
-  "version": 23,
-  "updated": "Dec 27, 2026",
+  "version": 24,
+  "updated": "Dec 28, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Nintendo. The Legend of Zelda and Ocarina of Time are trademarks of Nintendo.",
   "colors": ["#2FBF71", "#E8B923"],
-  "news": "Added Gold and Master time goals for all three Hall of Fallen Foes trials.",
+  "news": "Added goals for the new mic ocarina and calling Epona as young Link.",
   "categories": [
     {"id": "dungeons", "name": "Dungeons", "icon": "map", "note": "Clear every dungeon, from the Great Deku Tree to the final castle.", "items": [
       {"id": "oot.d.inside-the-deku-tree", "name": "Inside the Deku Tree", "detail": "Young Link's first dungeon, in Kokiri Forest.", "group": "Young Link"},
@@ -139,6 +139,8 @@
       {"id": "oot.q.threads-recap", "name": "Watch a recap from the Threads of Time", "detail": "Pick any finished entry in the pause menu to replay a short summary of it, per finalboss.io.", "group": "Side quests"},
       {"id": "oot.q.conversation-log", "name": "Reread a line with the Conversation Log", "detail": "New in the remake: before a conversation ends you can scroll back through what was said, so a missed hint is never lost.", "group": "Side quests"},
       {"id": "oot.q.log-side-7", "name": "Finish all 7 side quests in the quest log", "detail": "The remake's quest log tracks 20 quests: 13 main and 7 side. The side ones pay out songs, magic, Epona and the best sword.", "group": "Side quests"},
+      {"id": "oot.q.mic-ocarina", "name": "Play a song by humming into the Switch 2 mic", "detail": "New in the remake: hum a learned song from the in-game songbook instead of using buttons (button play still works) (allthings.how).", "group": "Side quests"},
+      {"id": "oot.q.child-epona-call", "name": "Call Epona as young Link", "detail": "New in the remake: young Link can summon her with Epona's Song, but only adult Link can ride (allthings.how).", "group": "Side quests"},
       {"id": "oot.q.log-all-20", "name": "Clear the whole quest log (20/20)", "detail": "All 13 main quests plus all 7 side quests, per gamertagmythras' quest list.", "group": "Side quests"}
     ]},
     {"id": "items", "name": "Items", "icon": "sports", "note": "Every item for your item screen.", "items": [
