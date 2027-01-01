@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 22,
-  "updated": "Dec 29, 2026",
+  "version": 23,
+  "updated": "Dec 31, 2026",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added a Casual co-op sweep and the PC bonus achievement, plus roadmap notes. Gearsmas runs to Jan 5.",
+  "news": "Added a Ranked match goal and the February Bow Tag event; ranked leaderboards are still coming. Gearsmas runs to Jan 5.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -117,10 +117,12 @@
       {"id": "geday.v.executioner-cog-4", "name": "Earn the Executioner medal for all 4 COG characters", "detail": "Marcus, Dom, Cole and Baird. Executions in Versus or Horde Siege count."},
       {"id": "geday.v.executioner-locust-4", "name": "Earn the Executioner medal for all 4 Locust characters", "detail": "RAAM, Myrrah, Vraahk and the Rifle Drone. Executions in Versus or Horde Siege count."},
       {"id": "geday.v.music-kit", "name": "Switch the main menu to a new Season 2 music kit", "detail": "Season 2 adds menu music kits, including the Cole Train Rap (Onyx Executioner Cole medal) and a RAAM track; the RAAM kit's unlock isn't stated yet."},
-      {"id": "geday.v.ranked-masters", "name": "Reach Masters rank in Ranked Versus", "detail": "Season 2 added leaderboards plus Masters and Grand Masters ranks for the top players. Crucible left Ranked."},
+      {"id": "geday.v.ranked-masters", "name": "Reach Masters rank in Ranked Versus", "detail": "Season 2 added leaderboards plus Masters and Grand Masters ranks for the top players. Crucible left Ranked. As of the Dec 10 patch the leaderboards were still in development, with details promised for early January (theclick.gg)."},
+      {"id": "geday.v.ranked-match", "name": "Play a Ranked Versus match", "detail": "Since Season 2, Ranked matchmaking uses Skill Division rather than Rank Rating, and Crucible is no longer in the Ranked playlist (theclick.gg)."},
       {"id": "geday.v.ranked-grand-masters", "name": "Reach Grand Masters rank in Ranked Versus", "detail": "The other new top rank announced for Season 2, for players at the top of the ladder. It may arrive partway through the season."},
       {"id": "geday.v.weekly-challenge", "name": "Complete a weekly Versus challenge", "detail": "6 Versus challenges reset each week, worth 1,000 to 5,000 XP; winning matches pays the most."},
-      {"id": "geday.v.event-mode", "name": "Play a limited-time Versus event mode", "detail": "Any event counts, so this one never expires. On now: Stay Frosty, a one-round Wingman with respawns and icy weapons, first team to 30 kills. Power weapons come out of presents (Gearsmas, until Jan 5, 2027)."}
+      {"id": "geday.v.event-mode", "name": "Play a limited-time Versus event mode", "detail": "Any event counts, so this one never expires. On now: Stay Frosty, a one-round Wingman with respawns and icy weapons, first team to 30 kills. Power weapons come out of presents (Gearsmas, until Jan 5, 2027)."},
+      {"id": "geday.v.bow-tag", "name": "Play a Torque Bow Tag event match", "detail": "A Valentine's event mode planned for February 2027 in Season 2; no exact dates yet (theclick.gg). Check back when it goes live."}
     ]},
     {"id": "goals", "name": "Big goals", "icon": "trophy", "note": "55 achievements worth 1,000 Gamerscore (per guides). None reported missable.", "items": [
       {"id": "geday.g.finish-the-campaign-in-co-op", "name": "Finish the campaign in co-op", "detail": ""},
