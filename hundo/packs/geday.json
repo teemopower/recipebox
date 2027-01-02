@@ -2,11 +2,11 @@
   "id": "geday",
   "title": "Gears of War: E-Day",
   "subtitle": "Campaign 100% checklist",
-  "version": 23,
-  "updated": "Dec 31, 2026",
+  "version": 24,
+  "updated": "Jan 1, 2027",
   "disclaimer": "Unofficial fan-made checklist. Not affiliated with, endorsed or sponsored by Microsoft, Xbox Game Studios or The Coalition. Gears of War is a trademark of Microsoft.",
   "colors": ["#C0392B", "#5D6D7E"],
-  "news": "Added a Ranked match goal and the February Bow Tag event; ranked leaderboards are still coming. Gearsmas runs to Jan 5.",
+  "news": "Added Ranked placement and Skill Division goals; Gearsmas runs to Jan 5.",
   "categories": [
     {"id": "story", "name": "Campaign", "icon": "map", "note": "A Prologue, five Acts (26 chapters) and an Epilogue.", "items": [
       {"id": "geday.s.boot-camp", "name": "Finish Boot Camp", "detail": "The tutorial opener. It has its own achievement."},
@@ -119,6 +119,8 @@
       {"id": "geday.v.music-kit", "name": "Switch the main menu to a new Season 2 music kit", "detail": "Season 2 adds menu music kits, including the Cole Train Rap (Onyx Executioner Cole medal) and a RAAM track; the RAAM kit's unlock isn't stated yet."},
       {"id": "geday.v.ranked-masters", "name": "Reach Masters rank in Ranked Versus", "detail": "Season 2 added leaderboards plus Masters and Grand Masters ranks for the top players. Crucible left Ranked. As of the Dec 10 patch the leaderboards were still in development, with details promised for early January (theclick.gg)."},
       {"id": "geday.v.ranked-match", "name": "Play a Ranked Versus match", "detail": "Since Season 2, Ranked matchmaking uses Skill Division rather than Rank Rating, and Crucible is no longer in the Ranked playlist (theclick.gg)."},
+      {"id": "geday.v.ranked-placements", "name": "Finish your Ranked placement matches", "detail": "Placements give you a Skill Division (used for matchmaking) and a Rank Rating, which mixes skill and time played and rises with wins (theclick.gg)."},
+      {"id": "geday.v.ranked-division-up", "name": "Climb to a higher Skill Division", "detail": "Earn more ranked points than you lose; higher divisions generally earn more points per win. Exact thresholds aren't published (theclick.gg)."},
       {"id": "geday.v.ranked-grand-masters", "name": "Reach Grand Masters rank in Ranked Versus", "detail": "The other new top rank announced for Season 2, for players at the top of the ladder. It may arrive partway through the season."},
       {"id": "geday.v.weekly-challenge", "name": "Complete a weekly Versus challenge", "detail": "6 Versus challenges reset each week, worth 1,000 to 5,000 XP; winning matches pays the most."},
       {"id": "geday.v.event-mode", "name": "Play a limited-time Versus event mode", "detail": "Any event counts, so this one never expires. On now: Stay Frosty, a one-round Wingman with respawns and icy weapons, first team to 30 kills. Power weapons come out of presents (Gearsmas, until Jan 5, 2027)."},
